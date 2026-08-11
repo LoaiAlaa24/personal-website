@@ -14,7 +14,12 @@ const Recommendations: React.FC = () => {
       relationship: "Managed Loay directly",
       date: "August 11, 2026",
       image: "/employees/Darko Veljaca.jpg",
-      testimonial: "One of the things I value most as a CRO is having people on the team who can translate technical complexity into business clarity, and Loay does this better than almost anyone I've worked with. He has profound skills with AI and automation, but what really makes him stand out is that he never loses sight of the business context. Every solution he proposes comes with a clear sense of the value it creates, and he's not afraid to bring his own ideas to the table and position them in a way that makes the \"why\" obvious to decision-makers. What I appreciate most, though, is how he communicates. He has a rare ability to walk non-technical people through challenges and solutions so they genuinely understand not just what's being built, but why it matters and what it means for the business. That's a skill you can't teach easily, and it's made cross-team collaboration so much smoother. Beyond the technical chops, he's simply a pleasure to work with, always responsive, always positive, always ready to help, and constantly eager to learn. He picks up new technologies quickly and never lets his skill set stagnate. If I had the chance, I'd hire him again 10 times over, without hesitation."
+      testimonial: "One of the things I value most as a CRO is having people on the team who can translate technical complexity into business clarity, and Loay does this better than almost anyone I've worked with. He has profound skills with AI and automation, but what really makes him stand out is that he never loses sight of the business context. Every solution he proposes comes with a clear sense of the value it creates, and he's not afraid to bring his own ideas to the table and position them in a way that makes the \"why\" obvious to decision-makers. What I appreciate most, though, is how he communicates. He has a rare ability to walk non-technical people through challenges and solutions so they genuinely understand not just what's being built, but why it matters and what it means for the business. That's a skill you can't teach easily, and it's made cross-team collaboration so much smoother. Beyond the technical chops, he's simply a pleasure to work with, always responsive, always positive, always ready to help, and constantly eager to learn. He picks up new technologies quickly and never lets his skill set stagnate. If I had the chance, I'd hire him again 10 times over, without hesitation.",
+      highlights: [
+        "translate technical complexity into business clarity",
+        "he never loses sight of the business context",
+        "I'd hire him again 10 times over, without hesitation"
+      ]
     },
     {
       name: "Mohamed Hamza",
@@ -22,7 +27,11 @@ const Recommendations: React.FC = () => {
       relationship: "Managed Loay directly",
       date: "June 8, 2025",
       image: "/employees/Mohamed Hamza.jpeg",
-      testimonial: "I had the distinct pleasure of working alongside Loay at Hotdesk, where he demonstrated exceptional leadership in spearheading a critical Machine Learning project. As the lead for both Data Engineering and Machine Learning, Loay was instrumental in driving the development and successful deployment of a complex ML model from its initial ideation phase all the way to production and beyond. Loay possesses a rare ability to not only conceptualize innovative AI/ML solutions but also to meticulously execute them. He consistently navigated the inherent ambiguities often found in data science projects with remarkable clarity and strategic thinking, transforming abstract ideas into tangible, impactful results. Beyond his technical prowess, Loay is a true leader and a positive force. He consistently elevated the team's capabilities, demonstrating an unwavering commitment to learning and sharing knowledge, while simultaneously inspiring those around him to achieve their best. His proactive approach, combined with his deep expertise, makes him an invaluable asset to any data-driven organization. I wholeheartedly recommend Loay to any team looking for an AI/Data Scientist who can not only deliver cutting-edge solutions but also lead, innovate, and thrive in dynamic environments."
+      testimonial: "I had the distinct pleasure of working alongside Loay at Hotdesk, where he demonstrated exceptional leadership in spearheading a critical Machine Learning project. As the lead for both Data Engineering and Machine Learning, Loay was instrumental in driving the development and successful deployment of a complex ML model from its initial ideation phase all the way to production and beyond. Loay possesses a rare ability to not only conceptualize innovative AI/ML solutions but also to meticulously execute them. He consistently navigated the inherent ambiguities often found in data science projects with remarkable clarity and strategic thinking, transforming abstract ideas into tangible, impactful results. Beyond his technical prowess, Loay is a true leader and a positive force. He consistently elevated the team's capabilities, demonstrating an unwavering commitment to learning and sharing knowledge, while simultaneously inspiring those around him to achieve their best. His proactive approach, combined with his deep expertise, makes him an invaluable asset to any data-driven organization. I wholeheartedly recommend Loay to any team looking for an AI/Data Scientist who can not only deliver cutting-edge solutions but also lead, innovate, and thrive in dynamic environments.",
+      highlights: [
+        "instrumental in driving the development and successful deployment of a complex ML model",
+        "transforming abstract ideas into tangible, impactful results"
+      ]
     },
     {
       name: "Max Weber",
@@ -112,6 +121,24 @@ const Recommendations: React.FC = () => {
       testimonial: "I had the privilege of working directly under Loay during my internship at EFG Holding. His leadership and guidance were instrumental in shaping my professional growth and making my experience both rewarding and impactful. Loay has a remarkable ability to manage teams with clarity, patience, and vision. He always ensured that I had the support and direction I needed while also giving me the space to take ownership of my work. His feedback was consistently constructive and insightful, encouraging me to grow, refine my skills, and approach challenges with confidence. What I admired most was how he fostered a positive and motivating work environment. He balanced professionalism with approachability, which made collaboration enjoyable and turned every challenge into an opportunity to learn rather than an obstacle. I am truly grateful for his mentorship and for the confidence I gained under his direct management. I highly recommend Loay for his leadership, strategic thinking, and the positive impact he brings to any team he leads."
     }
   ];
+
+  const renderTestimonial = (text: string, highlights?: string[]) => {
+    if (!highlights || highlights.length === 0) return text;
+
+    const escaped = highlights
+      .slice()
+      .sort((a, b) => b.length - a.length)
+      .map(phrase => phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const regex = new RegExp(`(${escaped.join('|')})`, 'g');
+
+    return text.split(regex).map((part, i) =>
+      highlights.includes(part) ? (
+        <strong key={i} className="font-semibold text-gray-900">{part}</strong>
+      ) : (
+        <React.Fragment key={i}>{part}</React.Fragment>
+      )
+    );
+  };
 
   // Auto-play functionality with progress timer
   useEffect(() => {
@@ -250,7 +277,7 @@ const Recommendations: React.FC = () => {
                     prevRecommendation();
                   }
                 }}
-                className="bg-gray-50 rounded-2xl p-4 sm:p-8 shadow-lg relative w-full h-[600px] sm:h-[500px] flex flex-col"
+                className="bg-gray-50 rounded-2xl p-4 sm:p-8 shadow-lg relative w-full h-[700px] sm:h-[620px] flex flex-col"
               >
                 {(() => {
                   const rec = recommendations[currentIndex];
@@ -306,7 +333,7 @@ const Recommendations: React.FC = () => {
 
                       {/* Testimonial */}
                       <blockquote className="text-gray-700 leading-relaxed text-base sm:text-lg italic flex-1 overflow-y-auto">
-                        "{rec.testimonial}"
+                        "{renderTestimonial(rec.testimonial, rec.highlights)}"
                       </blockquote>
 
                       {/* Bottom Border Accent */}
