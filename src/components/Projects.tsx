@@ -22,7 +22,7 @@ const Projects: React.FC = () => {
       github: null,
       demo: null,
       company: "Legartis GmbH",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       highlights: [
         "3 days to instant outreach on time-to-first-touch",
         "Automated record resolution & de-duplication",
@@ -40,7 +40,7 @@ const Projects: React.FC = () => {
       github: null,
       demo: null,
       company: "Legartis GmbH",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       highlights: [
         "Replaced 8 hrs/week of manual call review",
         "Unified customer wiki from calls + email",
@@ -58,7 +58,7 @@ const Projects: React.FC = () => {
       github: null,
       demo: null,
       company: "Legartis GmbH",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       highlights: [
         "45% of inbound product questions deflected",
         "Production RAG agent over curated knowledge base",
@@ -76,7 +76,7 @@ const Projects: React.FC = () => {
       github: null,
       demo: null,
       company: "Legartis GmbH",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       highlights: [
         "Per-account AI personalization at scale",
         "Reply sync back into HubSpot",
@@ -94,7 +94,7 @@ const Projects: React.FC = () => {
       github: null,
       demo: null,
       company: "Legartis GmbH",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       highlights: [
         "Event-driven product-to-CRM integration",
         "Full lifecycle automation (Lead → SQL)",

@@ -30,7 +30,7 @@ const Companies: React.FC = () => {
     },
     {
       name: "Legartis",
-      logo: "/companies/legartis.avif",
+      logo: "/companies/legartis_logo.jpeg",
       website: "https://www.legartis.ai/"
     },
     {

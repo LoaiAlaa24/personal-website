@@ -9,6 +9,14 @@ const Recommendations: React.FC = () => {
   const [progress, setProgress] = useState(0);
   const recommendations = [
     {
+      name: "Darko Veljača",
+      title: "Chief Revenue Officer @Legartis.ai | The Modern Marketer Podcast",
+      relationship: "Managed Loay directly",
+      date: "August 11, 2026",
+      image: "/employees/Darko Veljaca.jpg",
+      testimonial: "One of the things I value most as a CRO is having people on the team who can translate technical complexity into business clarity, and Loay does this better than almost anyone I've worked with. He has profound skills with AI and automation, but what really makes him stand out is that he never loses sight of the business context. Every solution he proposes comes with a clear sense of the value it creates, and he's not afraid to bring his own ideas to the table and position them in a way that makes the \"why\" obvious to decision-makers. What I appreciate most, though, is how he communicates. He has a rare ability to walk non-technical people through challenges and solutions so they genuinely understand not just what's being built, but why it matters and what it means for the business. That's a skill you can't teach easily, and it's made cross-team collaboration so much smoother. Beyond the technical chops, he's simply a pleasure to work with, always responsive, always positive, always ready to help, and constantly eager to learn. He picks up new technologies quickly and never lets his skill set stagnate. If I had the chance, I'd hire him again 10 times over, without hesitation."
+    },
+    {
       name: "Mohamed Hamza",
       title: "Software Engineer at Google",
       relationship: "Managed Loay directly",

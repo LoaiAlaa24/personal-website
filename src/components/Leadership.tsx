@@ -399,8 +399,8 @@ const Leadership: React.FC = () => {
                 <div className="bg-gradient-to-t from-black/80 via-black/50 to-transparent p-6 backdrop-blur-sm">
                   <div className="flex items-center space-x-4 text-white">
                     <div className="p-3 bg-black/40 backdrop-blur-md rounded-xl border border-white/30">
-                      <img 
-                        src="/charity/logo.JPG" 
+                      <img
+                        src="/charity/logo.png"
                         alt="Earth Charity Logo"
                         className="h-8 w-8 object-contain rounded"
                       />

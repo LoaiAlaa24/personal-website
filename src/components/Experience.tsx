@@ -36,7 +36,7 @@ const Experience: React.FC = () => {
       color: "from-emerald-500 to-cyan-600",
       image: "/personal_images/legartis/legartis.jpg",
       images: null,
-      logo: "/companies/legartis.avif"
+      logo: "/companies/legartis_logo.jpeg"
     },
     {
       company: "EFG Holding",
