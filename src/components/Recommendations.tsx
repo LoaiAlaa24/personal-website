@@ -39,14 +39,22 @@ const Recommendations: React.FC = () => {
       relationship: "Managed Loay directly",
       date: "June 1, 2025",
       image: "/employees/Max Weber.jpeg",
-      testimonial: "It’s rare to come across a working student as outstanding as Loay. Not only was he a pleasure to work with, he also demonstrated very good problem-solving skills across various projects at SWM. There he made several meaningful contributions to our Python development projects and impressed me in particular with his ability to tackle complex challenges in the field of AI. In addition to his technical strengths, Loay also exhibited very good communication skills. He led a well-received workshop on Deep Learning techniques for the entire team. There, he showcased both his expertise and his ability to convey complex ideas clearly. I can recommend him without hesitation."   },
+      testimonial: "It’s rare to come across a working student as outstanding as Loay. Not only was he a pleasure to work with, he also demonstrated very good problem-solving skills across various projects at SWM. There he made several meaningful contributions to our Python development projects and impressed me in particular with his ability to tackle complex challenges in the field of AI. In addition to his technical strengths, Loay also exhibited very good communication skills. He led a well-received workshop on Deep Learning techniques for the entire team. There, he showcased both his expertise and his ability to convey complex ideas clearly. I can recommend him without hesitation.",
+      highlights: [
+        "It’s rare to come across a working student as outstanding as Loay"
+      ]
+    },
     {
       name: "Mohamed Ayman Fathy",
       title: "Head of Growth (Ex. Swvl, TTS, Hotdesk)",
       relationship: "Worked with Loay on different teams",
       date: "June 1, 2025",
       image: "/employees/Mohamed Ayman Fathy.jpeg",
-      testimonial: "Loay is one of the brightest minds I’ve ever worked with, he single handedly came up and executed Hotdesk’s first ever recommendation engine that improved conversion rates by atleast 20% along with that solved one of the biggest problems we had, the image quality. He has built an image quality and classification model which contributed a significant increase in the Listings CTR%. I hope our paths cross again in the future! "
+      testimonial: "Loay is one of the brightest minds I’ve ever worked with, he single handedly came up and executed Hotdesk’s first ever recommendation engine that improved conversion rates by atleast 20% along with that solved one of the biggest problems we had, the image quality. He has built an image quality and classification model which contributed a significant increase in the Listings CTR%. I hope our paths cross again in the future! ",
+      highlights: [
+        "one of the brightest minds I’ve ever worked with",
+        "improved conversion rates by atleast 20%"
+      ]
     },
     {
       name: "Hala Hagag",
