@@ -30,3 +30,6 @@ yarn-error.log*
 
 # OS
 Thumbs.db
+
+# LinkedIn marketing assets (scripts, generated images/video, not part of the deployed site)
+/marketing/
