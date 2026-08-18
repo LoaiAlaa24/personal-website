@@ -5,7 +5,6 @@ import {
   PhoneIcon,
   MapPinIcon
 } from '@heroicons/react/24/outline';
-import LinkedInBadge from './LinkedInBadge';
 
 const Contact: React.FC = () => {
   const contactInfo = [
@@ -138,11 +137,6 @@ const Contact: React.FC = () => {
                 </motion.a>
               ))}
             </div>
-          </div>
-
-          {/* LinkedIn Badge */}
-          <div className="flex justify-center mt-10">
-            <LinkedInBadge />
           </div>
         </motion.div>
       </div>

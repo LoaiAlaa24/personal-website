@@ -23,7 +23,7 @@ const Recommendations: React.FC = () => {
     },
     {
       name: "Mohamed Hamza",
-      title: "Software Engineer at Google",
+      title: "Tech Lead @ Microsoft (Azure Core & AI) | Ex-Google | 65M+ Core DAU | 34% of Global AdMob Traffic Infrastructure",
       relationship: "Managed Loay directly",
       date: "June 8, 2025",
       image: "/employees/Mohamed Hamza.jpeg",
