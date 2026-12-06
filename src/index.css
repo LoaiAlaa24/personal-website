@@ -53,6 +53,19 @@ html {
 .hero-particle { animation: hero-particle 15s linear infinite both; will-change: transform, opacity; }
 .hero-bg-paused * { animation-play-state: paused !important; }
 
+@keyframes hero-photo {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -12px, 0); }
+}
+.hero-photo { animation: hero-photo 5s ease-in-out infinite; }
+
+/* Phones: keep the hero completely still (smooth scrolling matters more there). */
+@media (max-width: 767px) {
+  .hero-photo, .hero-float, .hero-pulse, .hero-particle { animation: none; will-change: auto; }
+  .hero-float, .hero-pulse, .hero-particle { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-photo { animation: none; }
   .hero-float, .hero-pulse, .hero-particle { animation: none; opacity: 0.4; }
 }
