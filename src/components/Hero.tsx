@@ -1,14 +1,10 @@
 import React from 'react';
 import { ArrowDownIcon, CalendarDaysIcon, DocumentArrowDownIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
 import AnimatedBackground from './AnimatedBackground';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const Hero: React.FC = () => {
-  const scrollToNext = () => {
-    const aboutSection = document.querySelector('#about');
-    if (aboutSection) {
-      aboutSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const scrollToNext = () => scrollToSection('#about');
 
   const handleDownloadResume = () => {
     // Download the actual CV
@@ -20,12 +16,7 @@ const Hero: React.FC = () => {
     document.body.removeChild(link);
   };
 
-  const handleGetInTouch = () => {
-    const contactSection = document.querySelector('#contact');
-    if (contactSection) {
-      contactSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const handleGetInTouch = () => scrollToSection('#contact');
 
   return (
     <section id="home" className="min-h-[65vh] flex items-center justify-center relative bg-gradient-to-br from-gray-50 via-white to-gray-100 overflow-hidden">
@@ -74,6 +65,7 @@ const Hero: React.FC = () => {
 
               <a
                 href="#book"
+                onClick={(e) => { e.preventDefault(); scrollToSection('#book'); }}
                 className="inline-flex items-center px-6 py-4 border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium rounded-lg transition-colors"
               >
                 <CalendarDaysIcon className="h-5 w-5 mr-2" />
