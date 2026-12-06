@@ -48,12 +48,12 @@ const Contact: React.FC = () => {
     <section id="contact" className="py-20 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          className="mb-12 max-w-3xl"
+          className="mb-12 max-w-3xl mx-auto text-center"
         >
           <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
             Get In Touch
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl">
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             I'm always open to discussing new opportunities, collaborations, or just having a chat about AI and technology.
           </p>
         </motion.div>
@@ -66,7 +66,7 @@ const Contact: React.FC = () => {
             Let's Connect
           </h3>
 
-          <div className="grid md:grid-cols-3 gap-6 mb-12">
+          <div className="grid sm:grid-cols-2 gap-6 mb-12 max-w-2xl mx-auto">
             {contactInfo.map((info, index) => (
               <motion.div
                 key={index}
@@ -125,7 +125,7 @@ const Contact: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center text-gray-600">
             <p className="mb-2">
-              © 2025 Loay Nasser. All rights reserved.
+              © {new Date().getFullYear()} Loay Nasser. All rights reserved.
             </p>
           </div>
         </div>

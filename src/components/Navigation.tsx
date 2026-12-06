@@ -20,6 +20,7 @@ const Navigation: React.FC = () => {
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
     { name: 'Skills', href: '#skills' },
+    { name: 'Book a call', href: '#book' },
     { name: 'Contact', href: '#contact' },
   ];
 

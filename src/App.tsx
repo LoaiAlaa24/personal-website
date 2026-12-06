@@ -10,6 +10,7 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Recommendations from './components/Recommendations';
 import References from './components/References';
+import Booking from './components/Booking';
 import Contact from './components/Contact';
 import Navigation from './components/Navigation';
 import Hotjar from './components/Hotjar';
@@ -32,6 +33,7 @@ function App() {
         <Projects />
         <Awards />
         <Skills />
+        <Booking />
         <Contact />
       </main>
     </div>

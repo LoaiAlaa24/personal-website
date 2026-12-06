@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownIcon, DocumentArrowDownIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
+import { ArrowDownIcon, CalendarDaysIcon, DocumentArrowDownIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
 import AnimatedBackground from './AnimatedBackground';
 
 const Hero: React.FC = () => {
@@ -62,19 +62,27 @@ const Hero: React.FC = () => {
             </div>
 
             <div
-              className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-12"
+              className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start items-center mb-12"
             >
               <button
                 onClick={handleDownloadResume}
-                className="inline-flex items-center px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"
+                className="inline-flex items-center px-6 py-4 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"
               >
                 <DocumentArrowDownIcon className="h-5 w-5 mr-2" />
                 Download Resume
               </button>
 
+              <a
+                href="#book"
+                className="inline-flex items-center px-6 py-4 border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium rounded-lg transition-colors"
+              >
+                <CalendarDaysIcon className="h-5 w-5 mr-2" />
+                Book a Session
+              </a>
+
               <button
                 onClick={handleGetInTouch}
-                className="inline-flex items-center px-8 py-4 border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium rounded-lg transition-colors"
+                className="inline-flex items-center px-6 py-4 border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium rounded-lg transition-colors"
               >
                 <EnvelopeIcon className="h-5 w-5 mr-2" />
                 Get in Touch
