@@ -32,7 +32,7 @@ const interviewPrep: Session[] = [
     title: 'System design mock interview',
     slug: 'system-design-mock-interview',
     minutes: 45,
-    price: 'Free',
+    price: '€29',
     description: 'A realistic system design round with detailed feedback on structure, trade-offs, and communication.',
   },
   {
