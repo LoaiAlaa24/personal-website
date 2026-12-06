@@ -47,17 +47,16 @@ const About: React.FC = () => {
           >
             <div className="prose prose-lg">
               <p className="text-gray-600 leading-relaxed mb-6">
-                I am a GTM Engineer / AI Engineer with international experience across Germany, Egypt, and the UAE.
-                With a Master's degree from the Technical University of Munich (TUM) and project collaborations
-                with top global companies, I specialize in building AI agents that plug directly into revenue
-                systems — enrichment, outbound, meeting intelligence, and RAG-powered sales tooling wired into
-                CRM and go-to-market stacks like HubSpot, Clay, and n8n.
+                I'm a Senior AI Engineer with 7+ years of experience across various domains, from
+                autonomous driving research at Volkswagen to enterprise NLP, recommendation systems, and
+                AI agents that power go-to-market teams. I studied at TUM and have built and shipped
+                across Germany, Egypt, and the UAE.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
-                From deploying production-grade models to fine-tuning LLMs and shipping event-driven integrations,
-                I bring full-stack intelligence to every product I touch. My work spans across GTM automation,
-                autonomous vehicle research, recommendation systems, and enterprise AI solutions that have
-                improved workflow efficiency by up to 70%.
+                What I love most is turning a promising idea into something people rely on every day. I
+                start by understanding how a team really works, then build AI that gives them their time
+                back. Along the way I mentor and teach, because watching someone else get it is one of the
+                best parts of the job.
               </p>
               <div className="grid grid-cols-2 gap-4 mt-8">
                 <div>

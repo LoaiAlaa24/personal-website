@@ -57,14 +57,16 @@ const Experience: React.FC = () => {
     },
     {
       company: "Volkswagen Group",
-      position: "Gen AI Researcher (Thesis)",
-      location: "Wolfsburg, Germany",
+      position: "AI Research and Development",
+      location: "Wolfsburg, Germany (On-site)",
       period: "Dec 2023 – Sep 2024",
       description: [
-        "Used Stable Diffusion + Unity for synthetic corner case generation in autonomous driving datasets",
-        "Fine-tuned Stable Diffusion XL on Audi's A2D2 dataset for enhanced synthetic data quality"
+        "Master Thesis: \"Simulation2Realism: Narrowing The Gap Between Simulation And Realism In Autonomous Driving\"",
+        "Conducted master thesis (graded 1.0) research focused on generating complex corner case datasets for autonomous driving algorithms using Diffusion Models",
+        "Implemented complex corner case scenes in the Unity game engine and transformed them into realistic scenes using generative AI",
+        "Generated high-quality synthetic data leveraging state-of-the-art diffusion models to enhance autonomous driving testing datasets"
       ],
-      technologies: ["Stable Diffusion", "Unity", "PyTorch", "Computer Vision", "Autonomous Driving"],
+      technologies: ["Diffusion Models", "Generative AI", "Unity", "PyTorch", "Computer Vision", "Python", "Autonomous Driving"],
       color: "from-green-500 to-teal-600",
       image: null,
       images: [
@@ -75,14 +77,17 @@ const Experience: React.FC = () => {
     },
     {
       company: "Hotdesk",
-      position: "Software Engineer (AI)",
-      location: "Dubai (remotely)",
+      position: "AI Software Engineer",
+      location: "Dubai, UAE (Remote)",
       period: "Sep 2022 – Dec 2023",
       description: [
-        "Built the recommendation engine, image quality filter (CNN + OpenCV), and optimized ETL pipelines on GCP",
-        "Served models via AWS Lambda & Flask for scalable production deployment"
+        "Responsible for research and development of Machine Learning models using Python; built a booking recommendation system using clustering methods",
+        "The recommendation engine enabled the business side to build more efficient subscription packages and increased the workspace change percentage for users",
+        "Developed a CNN model combined with OpenCV that classifies images of co-working spaces as good or bad using the company's criteria",
+        "Handled data ETL pipelines using SQL and visualized them in Google Data Studio to help the business side make critical decisions",
+        "Built data-driven solutions using state-of-the-art software engineering paradigms"
       ],
-      technologies: ["CNN", "OpenCV", "GCP", "AWS Lambda", "Flask", "Recommendation Systems"],
+      technologies: ["Python", "Clustering", "Recommendation Systems", "CNN", "OpenCV", "SQL", "Pandas", "Google Data Studio"],
       color: "from-orange-500 to-red-600",
       image: "/personal_images/hotdesk/hotdesk.jpg",
       images: null,
@@ -90,14 +95,17 @@ const Experience: React.FC = () => {
     },
     {
       company: "Stadtwerke München",
-      position: "Working Student (AI)",
-      location: "Munich, Germany",
-      period: "Oct 2022 – Dec 2023",
+      position: "AI Software Engineer",
+      location: "Munich, Germany (Hybrid)",
+      period: "Oct 2022 – Nov 2023",
       description: [
-        "Built LLM-based systems like German email classifier (BERT), PDF anonymization (OCR + NLP)",
-        "Developed enterprise AI solutions for municipal services automation"
+        "Responsible for developing AI-driven solutions using PyTorch",
+        "Implemented German email classification using NLP, classifying emails into 10 topics by fine-tuning German BERT",
+        "Implemented a data anonymization model that takes PDF documents as input, uses OCR to extract text, and anonymizes it using NLP entity recognition",
+        "Fine-tuned BERT, spaCy and Flair on an SWM NER dataset to build the data anonymization pipeline",
+        "Utilized Regex to match complex data patterns"
       ],
-      technologies: ["BERT", "NLP", "OCR", "LLMs", "German Language Processing"],
+      technologies: ["PyTorch", "BERT", "NLP", "NER", "OCR", "spaCy", "Flair", "LLMs", "Regex"],
       color: "from-indigo-500 to-purple-600",
       image: "/personal_images/swm/swm.gif",
       images: null,
@@ -105,14 +113,19 @@ const Experience: React.FC = () => {
     },
     {
       company: "KNOWRON",
-      position: "Working Student (ML/Software)",
-      location: "Munich, Germany",
+      position: "Software Engineer",
+      location: "Munich, Germany (Hybrid)",
       period: "Jul 2021 – Sep 2022",
       description: [
-        "Built dense retrieval search engine and co-developed mobile apps (Voith, ASM) published on App Stores",
-        "Implemented semantic search capabilities for industrial documentation"
+        "Developed the NLP engine and built the dense passage retrieval search engine",
+        "Built dense passage retrieval using Generative Pseudo Labeling (GPL), utilizing embeddings to search by semantic meaning instead of syntax overlap",
+        "Built the KNOWRON and Voith apps that enable workers to search and retrieve documents for a specified machine",
+        "Built the Control Suite web application, designed as the portal for the business side (companies, manufacturers, etc.)",
+        "Met the KPIs set by stakeholders to help raise funding",
+        "Used the MERN stack as the main development paradigm for the apps and the Control Suite",
+        "Published the KNOWRON and Voith apps on the App Store and Google Play"
       ],
-      technologies: ["Dense Retrieval", "React Native", "Semantic Search", "Mobile Development"],
+      technologies: ["Dense Retrieval", "GPL", "Semantic Search", "NLP", "MERN Stack", "React Native", "Web Engineering"],
       color: "from-cyan-500 to-blue-600",
       image: "/personal_images/knowron/IMG_6487.jpg",
       images: null,
