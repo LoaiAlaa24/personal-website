@@ -47,10 +47,10 @@ const Hero: React.FC = () => {
                 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-gray-900 mb-6"
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.2 }}
+                transition={{ duration: 0.5, delay: 0.05 }}
               >
                 <span className="block">Hi, I'm</span>
-                <span className="block bg-gradient-to-r from-primary-600 to-blue-600 bg-clip-text text-transparent">
+                <span className="block text-primary-700">
                   Loay Nasser
                 </span>
               </motion.h1>
@@ -59,7 +59,7 @@ const Hero: React.FC = () => {
                 className="text-xl sm:text-2xl lg:text-3xl text-gray-600 mb-8 max-w-4xl mx-auto lg:mx-0 leading-relaxed"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
+                transition={{ duration: 0.5, delay: 0.1 }}
               >
                 Senior AI Engineer
               </motion.p>
@@ -68,7 +68,7 @@ const Hero: React.FC = () => {
                 className="text-lg sm:text-xl text-gray-500 mb-8 max-w-5xl mx-auto lg:mx-0 leading-relaxed"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
+                transition={{ duration: 0.5, delay: 0.15 }}
               >
                 Turning research into products and pipelines into revenue.
               </motion.p>
@@ -77,13 +77,11 @@ const Hero: React.FC = () => {
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.8 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-12"
             >
               <motion.button
                 onClick={handleDownloadResume}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"
               >
                 <DocumentArrowDownIcon className="h-5 w-5 mr-2" />
@@ -92,8 +90,6 @@ const Hero: React.FC = () => {
 
               <motion.button
                 onClick={handleGetInTouch}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center px-8 py-4 border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium rounded-lg transition-colors"
               >
                 <EnvelopeIcon className="h-5 w-5 mr-2" />
@@ -104,14 +100,13 @@ const Hero: React.FC = () => {
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ duration: 0.8, delay: 1.2 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
               className="flex justify-center lg:justify-start space-x-6 mb-12 lg:mb-0"
             >
               <motion.a
                 href="https://github.com/LoaiAlaa24"
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.1 }}
                 className="text-gray-600 hover:text-primary-600 transition-colors"
               >
                 <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -122,7 +117,6 @@ const Hero: React.FC = () => {
                 href="https://linkedin.com/in/loaynaser"
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.1 }}
                 className="text-gray-600 hover:text-primary-600 transition-colors"
               >
                 <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -131,7 +125,6 @@ const Hero: React.FC = () => {
               </motion.a>
               <motion.a
                 href="mailto:loay.nasserr@gmail.com"
-                whileHover={{ scale: 1.1 }}
                 className="text-gray-600 hover:text-primary-600 transition-colors"
               >
                 <EnvelopeIcon className="h-8 w-8" />
@@ -144,9 +137,9 @@ const Hero: React.FC = () => {
             className="lg:col-span-2 order-1 lg:order-2 relative flex justify-center"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.9, delay: 0.3 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <div className="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-primary-400 via-blue-400 to-purple-400 blur-3xl opacity-30" />
+            <div className="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-primary-300 blur-3xl opacity-30" />
             <motion.img
               src="/personal_images/founder.webp"
               alt="Loay Nasser"
@@ -163,8 +156,7 @@ const Hero: React.FC = () => {
         onClick={scrollToNext}
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 1.4 }}
-        whileHover={{ y: -5 }}
+        transition={{ duration: 0.5, delay: 0.4 }}
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-gray-500 hover:text-primary-600 transition-colors"
       >
         <motion.div

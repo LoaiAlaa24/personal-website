@@ -25,24 +25,15 @@ const About: React.FC = () => {
     <section id="about" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-12 max-w-3xl"
         >
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
             About Me
           </h2>
-          <div className="w-24 h-1 bg-primary-600 mx-auto rounded-full"></div>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
           >
             <div className="prose prose-lg">
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -79,19 +70,11 @@ const About: React.FC = () => {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
             className="space-y-6"
           >
             {highlights.map((highlight, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: index * 0.2 }}
-                viewport={{ once: true }}
                 className="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow"
               >
                 <div className="flex items-start space-x-4">
@@ -114,17 +97,13 @@ const About: React.FC = () => {
 
         {/* Education Section */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="mt-20"
         >
           <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">
             Education
           </h3>
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-gradient-to-r from-primary-50 to-blue-50 p-6 rounded-lg">
+            <div className="bg-gradient-to-r from-primary-50 to-primary-50 p-6 rounded-lg">
               <div className="flex items-center mb-4">
                 <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4 border border-gray-200">
                   <img loading="lazy" decoding="async" src="/universities/tum.png" alt="TUM Logo" className="w-8 h-8 object-contain" />
@@ -146,7 +125,7 @@ const About: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-lg">
+            <div className="bg-gradient-to-r from-primary-50 to-primary-50 p-6 rounded-lg">
               <div className="flex items-center mb-4">
                 <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4 border border-gray-200">
                   <img loading="lazy" decoding="async" src="/universities/guc.png" alt="GUC Logo" className="w-8 h-8 object-contain" />
@@ -155,7 +134,7 @@ const About: React.FC = () => {
                   <h4 className="text-lg font-semibold text-gray-900">
                     B.Sc. Computer Science and Engineering
                   </h4>
-                  <p className="text-blue-600 font-medium">
+                  <p className="text-primary-600 font-medium">
                     German University in Cairo (GUC)
                   </p>
                 </div>
@@ -171,15 +150,11 @@ const About: React.FC = () => {
 
         {/* Fun Fact */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="mt-16 text-center"
         >
-          <div className="bg-gradient-to-r from-orange-50 to-red-50 p-8 rounded-lg max-w-2xl mx-auto">
+          <div className="bg-gradient-to-r from-primary-50 to-primary-50 p-8 rounded-lg max-w-2xl mx-auto">
             <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center justify-center gap-2">
-              <FireIcon className="h-6 w-6 text-orange-600" />
+              <FireIcon className="h-6 w-6 text-primary-600" />
               Fun Facts
             </h3>
             <p className="text-gray-600">

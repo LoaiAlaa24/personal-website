@@ -35,10 +35,6 @@ const References: React.FC = () => {
     <section id="references" className="py-16 bg-white border-t border-gray-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="text-center mb-12"
         >
           <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -53,11 +49,6 @@ const References: React.FC = () => {
           {references.map((ref, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              viewport={{ once: true }}
-              whileHover={{ y: -5 }}
               className="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-all duration-300"
             >
               {/* Company Header */}
@@ -97,8 +88,6 @@ const References: React.FC = () => {
                   href={ref.certificateFile}
                   target="_blank"
                   rel="noopener noreferrer"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
                   className="flex-1 inline-flex items-center justify-center px-3 py-2 bg-primary-600 hover:bg-primary-700 text-white text-xs font-medium rounded transition-colors"
                 >
                   <EyeIcon className="h-3 w-3 mr-1" />
@@ -107,8 +96,6 @@ const References: React.FC = () => {
                 <motion.a
                   href={ref.certificateFile}
                   download
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
                   className="flex-1 inline-flex items-center justify-center px-3 py-2 bg-gray-600 hover:bg-gray-700 text-white text-xs font-medium rounded transition-colors"
                 >
                   <DocumentArrowDownIcon className="h-3 w-3 mr-1" />

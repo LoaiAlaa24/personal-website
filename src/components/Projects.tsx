@@ -17,7 +17,7 @@ const Projects: React.FC = () => {
       description: "Agentic enrichment pipeline (Claude + Clay MCP + agentic web research) that resolves, verifies, and de-duplicates company and contact records, scores them against the ICP, and auto-routes high-fit accounts to the matching rep — cutting time-to-first-touch from 3 days to instant outreach.",
       technologies: ["Claude", "Clay", "MCP", "Agentic Web Research", "ICP Scoring", "HubSpot"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
-      color: "from-emerald-500 to-teal-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -35,7 +35,7 @@ const Projects: React.FC = () => {
       description: "Agentic pipeline syncing Grain call recordings (MCP) and HubSpot email threads into a unified customer wiki, extracting SUGAARR metrics and writing them back to CRM — replacing 8 hrs/week of manual call review and feeding verbatim customer pain points to Product, Sales, and Customer Success.",
       technologies: ["Grain", "MCP", "HubSpot", "SUGAARR", "Agentic Pipelines", "CRM Sync"],
       icon: <ChatBubbleBottomCenterTextIcon className="h-8 w-8" />,
-      color: "from-cyan-500 to-blue-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -53,7 +53,7 @@ const Projects: React.FC = () => {
       description: "Shipped Charlie, a production RAG sales agent over a curated knowledge base, instrumented to log prospect questions as intent signals for reps — deflecting 45% of inbound product questions.",
       technologies: ["RAG", "LLMs", "Knowledge Base", "Intent Signals", "Sales Automation"],
       icon: <SparklesIcon className="h-8 w-8" />,
-      color: "from-purple-600 to-pink-700",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -71,7 +71,7 @@ const Projects: React.FC = () => {
       description: "Engineered a multichannel outbound engine integrating Clay, Instantly, and HeyReach with per-account AI personalization and reply sync back to HubSpot, plus a self-serve prospecting agent so reps build ICP-matched lists without engineering.",
       technologies: ["Clay", "Instantly", "HeyReach", "AI Personalization", "HubSpot", "Prospecting Agents"],
       icon: <CpuChipIcon className="h-8 w-8" />,
-      color: "from-orange-500 to-red-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -89,7 +89,7 @@ const Projects: React.FC = () => {
       description: "Owned the event-driven integration layer between product and HubSpot (n8n + Kafka): user/company creation, trial activity, in-product surveys, and lifecycle progression (Lead → MQL → Self-Service → SQL), with version control and review conventions.",
       technologies: ["n8n", "Kafka", "HubSpot", "Event-Driven Architecture", "Lifecycle Automation"],
       icon: <CodeBracketIcon className="h-8 w-8" />,
-      color: "from-indigo-500 to-purple-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -107,7 +107,7 @@ const Projects: React.FC = () => {
       description: "AI-powered HR recruitment system using semantic search and LLMs to match job descriptions with top candidates. Leverages advanced natural language processing to understand job requirements and candidate profiles, delivering precise matches based on skills, experience, and cultural fit.",
       technologies: ["Semantic Search", "LLMs", "NLP", "Vector Databases", "Python", "FastAPI", "Embeddings", "RAG"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
-      color: "from-violet-600 to-purple-700",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -125,7 +125,7 @@ const Projects: React.FC = () => {
       description: "LangGraph-powered RAG workflow chatbot that revolutionizes document retrieval and automates manual tasks. Built multi-modal RAG pipelines enabling LLMs to query across text, images, and tables, reducing manual process time by 70% through Power Automate integration.",
       technologies: ["LangGraph", "RAG", "FastAPI", "Azure", "Power Automate", "LangSmith", "RAGAS", "Pandas", "SQL"],
       icon: <ChatBubbleBottomCenterTextIcon className="h-8 w-8" />,
-      color: "from-blue-600 to-indigo-700",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/efg holding.webp",
       github: null,
       demo: null,
@@ -143,7 +143,7 @@ const Projects: React.FC = () => {
       description: "Narrowing the gap between Simulation and Realism in Autonomous Driving. Adaptation of image generative AI model to autonomous driving dataset, creation of corner case scenarios in simulation and transformation to realistic street scenes.",
       technologies: ["Unity", "Stable Diffusion XL", "PyTorch", "Computer Vision", "Autonomous Driving"],
       icon: <CpuChipIcon className="h-8 w-8" />,
-      color: "from-green-500 to-teal-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/volkswagen 1.webp",
       github: null,
       demo: null,
@@ -161,7 +161,7 @@ const Projects: React.FC = () => {
       description: "TUM Practical Project Course implementing cross-task generalization to enable a FLAN T5 model to generalize to seen and unseen tasks. Utilized Zero-Shot Learning, Few-Shot Learning, and advanced prompt engineering techniques with instruction fine-tuning and Parameter Efficient Fine-tuning (PEFT).",
       technologies: ["FLAN T5", "Zero-Shot Learning", "Few-Shot Learning", "Prompt Engineering", "PEFT", "PrivacyGLUE"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
-      color: "from-emerald-500 to-teal-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/tum practical course.webp",
       github: null,
       demo: null,
@@ -179,7 +179,7 @@ const Projects: React.FC = () => {
       description: "Built Hotdesk's first recommendation engine enabling users to receive listing recommendations based on multiple attributes, improving user retention rate by over 20%. Available in the app's 'Top picks for you' section.",
       technologies: ["Python", "Flask", "AWS", "Machine Learning", "Recommendation Systems"],
       icon: <SparklesIcon className="h-8 w-8" />,
-      color: "from-orange-500 to-red-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/hotdesk recommendation engine.webp",
       github: null,
       demo: null,
@@ -197,7 +197,7 @@ const Projects: React.FC = () => {
       description: "Developed CNN ML model & OpenCV system that analyzes listing image quality through detecting objects, watermarks, blurriness and brightness, granting scores based on business requirements with 90%+ accuracy.",
       technologies: ["Python", "OpenCV", "CNN", "Google Data Studio", "Computer Vision"],
       icon: <CpuChipIcon className="h-8 w-8" />,
-      color: "from-blue-500 to-cyan-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/hotdesk quality assurance.webp",
       github: null,
       demo: null,
@@ -215,7 +215,7 @@ const Projects: React.FC = () => {
       description: "Implemented Data Anonymization model that processes PDF documents using OCR and anonymizes text using NLP Entity Recognition by fine-tuning BERT, Spacy and Flair models with Presidio and regex algorithms.",
       technologies: ["Python", "Azure", "BERT", "Spacy", "Presidio", "OCR", "NLP"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
-      color: "from-purple-500 to-pink-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/swm redacting docs.png",
       github: null,
       demo: null,
@@ -233,7 +233,7 @@ const Projects: React.FC = () => {
       description: "Implemented German Email Classification using NLP that classifies emails into 10 topics by fine-tuning German BERT model. Used Latent Dirichlet Allocation (LDA) for email clustering and labeling.",
       technologies: ["Python", "PyTorch", "German BERT", "LDA", "NLP"],
       icon: <ChatBubbleBottomCenterTextIcon className="h-8 w-8" />,
-      color: "from-indigo-500 to-purple-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/swm email classifier.webp",
       github: null,
       demo: null,
@@ -251,7 +251,7 @@ const Projects: React.FC = () => {
       description: "Improving Information Retrieval through Dense Textual Representations. Built Dense Passage Retrieval (DPR) search engine offering advantages over BM25 algorithm by focusing on semantic meaning rather than syntactic overlap using embeddings and cosine similarity.",
       technologies: ["Dense Passage Retrieval", "Embeddings", "Cosine Similarity", "Flutter", "GPL", "BEIR Format"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
-      color: "from-teal-500 to-green-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/knowron Dense Passage.webp",
       github: null,
       demo: null,
@@ -269,7 +269,7 @@ const Projects: React.FC = () => {
       description: "AI-powered personal assistant helping deskless workers spend less time searching and more time finding. Developed two cross-platform applications using React Native: KNOWRON & Voith with offline mode, articles/documents search, and QR scanning.",
       technologies: ["React Native", "Cross-platform", "Offline Storage", "QR Scanning", "Mobile Development"],
       icon: <DevicePhoneMobileIcon className="h-8 w-8" />,
-      color: "from-cyan-500 to-blue-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/knowron apps.webp",
       github: null,
       demo: null,
@@ -287,7 +287,7 @@ const Projects: React.FC = () => {
       description: "Business control suite built using MERN stack to enable the business side to add features seen on the mobile app. Developed responsive web application with MaterialUI and Grid, including analytics dashboard and content management.",
       technologies: ["React.js", "MERN Stack", "Material-UI", "Analytics", "Content Management"],
       icon: <CodeBracketIcon className="h-8 w-8" />,
-      color: "from-blue-500 to-indigo-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -305,7 +305,7 @@ const Projects: React.FC = () => {
       description: "Bachelor thesis project implementing a crowded Egyptian-like track simulator using Unity3D. Created autonomous car agent with obstacles including road signs and pedestrians to simulate real Egyptian driving challenges using Supervised Machine Learning with Keras and CNN.",
       technologies: ["C#", "Python", "Keras", "Unity3D", "CNN", "Supervised Learning"],
       icon: <CpuChipIcon className="h-8 w-8" />,
-      color: "from-yellow-500 to-orange-600",
+      color: "from-primary-600 to-primary-700",
       image: "/projects/drive like an egyptian.webp",
       github: null,
       demo: "https://www.youtube.com/watch?v=_mnGsw9FBTk",
@@ -323,7 +323,7 @@ const Projects: React.FC = () => {
       description: "Built mobile applications for clients using React Native, iOS Native & Android Native. Published American University in Cairo app to App Store and Google Play. Specialized in custom software development and enterprise solutions.",
       technologies: ["React Native", "iOS Native", "Android Native", "Mobile Development", "App Store"],
       icon: <DevicePhoneMobileIcon className="h-8 w-8" />,
-      color: "from-pink-500 to-rose-600",
+      color: "from-primary-600 to-primary-700",
       image: null,
       github: null,
       demo: null,
@@ -344,17 +344,12 @@ const Projects: React.FC = () => {
     <section id="projects" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-12 max-w-3xl"
         >
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
             Featured Projects
           </h2>
-          <div className="w-24 h-1 bg-primary-600 mx-auto rounded-full"></div>
-          <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-600 max-w-2xl">
             A showcase of AI systems and applications I've built to solve real-world problems
           </p>
         </motion.div>
@@ -363,11 +358,6 @@ const Projects: React.FC = () => {
           {projects.map((project, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.1 }}
-              viewport={{ once: true }}
-              whileHover={{ scale: 1.01 }}
               className="group bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-gray-100"
             >
               {/* Project Image */}
@@ -413,7 +403,6 @@ const Projects: React.FC = () => {
                         href={project.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        whileHover={{ scale: 1.1 }}
                         className="p-2 text-gray-400 hover:text-primary-600 transition-colors bg-gray-50 rounded-lg"
                       >
                         <CodeBracketIcon className="h-5 w-5" />
@@ -424,7 +413,6 @@ const Projects: React.FC = () => {
                         href={project.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        whileHover={{ scale: 1.1 }}
                         className="p-2 text-gray-400 hover:text-primary-600 transition-colors bg-gray-50 rounded-lg"
                       >
                         <ArrowTopRightOnSquareIcon className="h-5 w-5" />
@@ -475,10 +463,6 @@ const Projects: React.FC = () => {
 
         {/* Additional Projects CTA */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="text-center mt-16"
         >
           <div className="bg-gradient-to-r from-gray-100 to-gray-200 p-8 rounded-lg max-w-2xl mx-auto">
@@ -492,8 +476,6 @@ const Projects: React.FC = () => {
               href="https://github.com/LoaiAlaa24"
               target="_blank"
               rel="noopener noreferrer"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
               className="inline-flex items-center px-6 py-3 bg-gray-900 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"
             >
               <svg className="h-5 w-5 mr-2" fill="currentColor" viewBox="0 0 24 24">

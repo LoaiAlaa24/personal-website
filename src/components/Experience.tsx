@@ -1,9 +1,19 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { CalendarIcon, MapPinIcon, ChevronLeftIcon, ChevronRightIcon } from '@heroicons/react/24/outline';
+import { ChevronDownIcon, ChevronLeftIcon, ChevronRightIcon } from '@heroicons/react/24/outline';
 
 const Experience: React.FC = () => {
   const [imageIndices, setImageIndices] = useState<{[key: number]: number}>({});
+  // Each role opens independently so clicking one never collapses a role above it
+  // (which would shift the page). The current role starts open.
+  const [openRoles, setOpenRoles] = useState<Set<number>>(() => new Set([0]));
+  const toggleRole = (index: number) =>
+    setOpenRoles(prev => {
+      const next = new Set(prev);
+      if (next.has(index)) next.delete(index);
+      else next.add(index);
+      return next;
+    });
 
   const handleNextImage = (expIndex: number, totalImages: number) => {
     setImageIndices(prev => ({
@@ -33,7 +43,6 @@ const Experience: React.FC = () => {
         "Owned the event-driven integration layer between product and HubSpot (n8n + Kafka): user/company creation, trial activity, in-product surveys, and lifecycle progression (Lead → MQL → Self-Service → SQL), with version control and review conventions."
       ],
       technologies: ["Claude", "Clay", "MCP", "AI Agents", "n8n", "Kafka", "HubSpot", "Grain", "Instantly", "HeyReach", "RAG"],
-      color: "from-emerald-500 to-cyan-600",
       image: "/personal_images/legartis/legartis.webp",
       images: null,
       logo: "/companies/legartis_logo.jpeg"
@@ -50,7 +59,6 @@ const Experience: React.FC = () => {
         "Conduct daily workshops teaching software engineering and AI concepts from basic to advanced level"
       ],
       technologies: ["LangGraph", "FastAPI", "Azure", "Microsoft Power Automate", "LangSmith", "RAGAS", "Mentoring", "Teaching"],
-      color: "from-blue-500 to-purple-600",
       image: "/personal_images/efg/efg-team.webp",
       images: null,
       logo: "/companies/EFG_Holding_5e28ead0a8.png"
@@ -66,7 +74,6 @@ const Experience: React.FC = () => {
         "Presented the results to the Volkswagen Executive Board at the annual Future Mobility Days"
       ],
       technologies: ["Diffusion Models", "Generative AI", "Unity", "PyTorch", "Computer Vision", "Python", "Autonomous Driving"],
-      color: "from-green-500 to-teal-600",
       image: null,
       images: [
         "/personal_images/volkswagen/volkswagen group.webp",
@@ -85,7 +92,6 @@ const Experience: React.FC = () => {
         "Owned SQL ETL pipelines and Google Data Studio dashboards that informed critical business decisions"
       ],
       technologies: ["Python", "Clustering", "Recommendation Systems", "CNN", "OpenCV", "SQL", "Pandas", "Google Data Studio"],
-      color: "from-orange-500 to-red-600",
       image: "/personal_images/hotdesk/hotdesk.webp",
       images: null,
       logo: "/companies/hotdesk.png"
@@ -101,7 +107,6 @@ const Experience: React.FC = () => {
         "Developed AI-driven solutions in PyTorch for enterprise process automation"
       ],
       technologies: ["PyTorch", "BERT", "NLP", "NER", "OCR", "spaCy", "Flair", "LLMs", "Regex"],
-      color: "from-indigo-500 to-purple-600",
       image: "/personal_images/swm/swm.webp",
       images: null,
       logo: "/companies/swm.png"
@@ -117,7 +122,6 @@ const Experience: React.FC = () => {
         "Delivered on stakeholder KPIs that supported the company's fundraising"
       ],
       technologies: ["Dense Retrieval", "GPL", "Semantic Search", "NLP", "MERN Stack", "React Native", "Web Engineering"],
-      color: "from-cyan-500 to-blue-600",
       image: "/personal_images/knowron/IMG_6487.webp",
       images: null,
       logo: "/companies/Knowron.png"
@@ -132,7 +136,6 @@ const Experience: React.FC = () => {
         "Built full-stack applications serving thousands of university students and faculty"
       ],
       technologies: ["React Native", "ReactJS", "Full-Stack Development", "Mobile Apps"],
-      color: "from-pink-500 to-rose-600",
       image: null,
       images: null,
       logo: "/companies/Extreme-Solution-Egypt.png"
@@ -147,7 +150,6 @@ const Experience: React.FC = () => {
         "Taught CSEN201 to second semester students, focusing on Java and advanced OOP concepts"
       ],
       technologies: ["Python", "Java", "OOP", "Teaching", "Programming Fundamentals"],
-      color: "from-teal-500 to-green-600",
       image: "/personal_images/guc/package.webp",
       images: null,
       logo: "/companies/guc.png"
@@ -156,206 +158,138 @@ const Experience: React.FC = () => {
 
   return (
     <section id="experience" className="py-20 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="mb-12 max-w-3xl">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
             Experience
           </h2>
-          <div className="w-24 h-1 bg-primary-600 mx-auto rounded-full"></div>
-          <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto">
-            My journey across leading tech companies, building AI systems that make a difference
+          <p className="text-lg text-gray-600 max-w-2xl">
+            Eight roles across research, product engineering, and go-to-market AI. Open any role for the details.
           </p>
-        </motion.div>
-
-        <div className="relative">
-          {/* Timeline line */}
-          <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gray-300"></div>
-
-          <div className="space-y-12">
-            {experiences.map((exp, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className={`relative flex items-center ${
-                  index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                }`}
-              >
-                {/* Timeline dot */}
-                <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 -translate-y-1/2 top-1/2">
-                  <div className={`w-4 h-4 rounded-full bg-gradient-to-r ${exp.color} border-4 border-white shadow-lg`}></div>
-                </div>
-
-                {/* Content */}
-                <div className={`w-full md:w-5/12 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
-                  <motion.div
-                    whileHover={{ scale: 1.02 }}
-                    className="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 group"
-                  >
-                    {/* Header */}
-                    <div className="mb-4">
-                      
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">
-                        {exp.position}
-                      </h3>
-                      
-                      <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600 mb-4">
-                        <div className="flex items-center">
-                          {exp.logo && (
-                            <img loading="lazy" decoding="async" 
-                              src={exp.logo} 
-                              alt={`${exp.company} logo`}
-                              className="w-5 h-5 object-contain mr-2"
-                              onError={(e) => {
-                                const target = e.target as HTMLImageElement;
-                                target.style.display = 'none';
-                              }}
-                            />
-                          )}
-                          <span className="font-semibold text-primary-600">
-                            {exp.company}
-                          </span>
-                        </div>
-                        <div className="flex items-center">
-                          <MapPinIcon className="h-4 w-4 mr-1" />
-                          {exp.location}
-                        </div>
-                        <div className="flex items-center">
-                          <CalendarIcon className="h-4 w-4 mr-1" />
-                          {exp.period}
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Image/Slider */}
-                    {(exp.image || exp.images) && (
-                      <div className="mb-6">
-                        <div className="relative rounded-lg overflow-hidden shadow-md">
-                          {exp.images && Array.isArray(exp.images) && exp.images.length > 1 ? (
-                            // Multiple images - show slider
-                            <>
-                              <AnimatePresence mode="wait">
-                                <motion.img
-                                  loading="lazy"
-                                  decoding="async"
-                                  key={`${index}-${imageIndices[index] || 0}`}
-                                  src={exp.images![imageIndices[index] || 0]}
-                                  alt={`${exp.company} experience - Image ${(imageIndices[index] || 0) + 1}`}
-                                  className="w-full h-48 object-cover"
-                                  initial={{ opacity: 0, x: 300 }}
-                                  animate={{ opacity: 1, x: 0 }}
-                                  exit={{ opacity: 0, x: -300 }}
-                                  transition={{ duration: 0.5, ease: "easeInOut" }}
-                                />
-                              </AnimatePresence>
-
-                              {/* Navigation Arrows */}
-                              <button
-                                onClick={() => handlePrevImage(index, exp.images!.length)}
-                                className="absolute left-2 top-1/2 transform -translate-y-1/2 p-2 bg-black/30 hover:bg-black/50 rounded-full text-white transition-all duration-300 opacity-0 group-hover:opacity-100"
-                              >
-                                <ChevronLeftIcon className="h-4 w-4" />
-                              </button>
-                              <button
-                                onClick={() => handleNextImage(index, exp.images!.length)}
-                                className="absolute right-2 top-1/2 transform -translate-y-1/2 p-2 bg-black/30 hover:bg-black/50 rounded-full text-white transition-all duration-300 opacity-0 group-hover:opacity-100"
-                              >
-                                <ChevronRightIcon className="h-4 w-4" />
-                              </button>
-
-                              {/* Dots Indicator */}
-                              <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-1">
-                                {exp.images!.map((_, imgIndex) => (
-                                  <button
-                                    key={imgIndex}
-                                    onClick={() => setImageIndices(prev => ({...prev, [index]: imgIndex}))}
-                                    className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                                      imgIndex === (imageIndices[index] || 0)
-                                        ? 'bg-white w-6'
-                                        : 'bg-white/50 hover:bg-white/70'
-                                    }`}
-                                  />
-                                ))}
-                              </div>
-                            </>
-                          ) : (
-                            // Single image
-                            <img loading="lazy" decoding="async" 
-                              src={exp.image || (exp.images && exp.images[0]) || ''} 
-                              alt={`${exp.company} experience`}
-                              className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"
-                            />
-                          )}
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Description */}
-                    <div className="mb-6">
-                      <ul className="space-y-2">
-                        {exp.description.map((desc, descIndex) => (
-                          <li key={descIndex} className="text-gray-600 leading-relaxed flex items-start">
-                            <span className="text-primary-600 mr-2 mt-2">•</span>
-                            {desc}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    {/* Technologies */}
-                    <div className="flex flex-wrap gap-2">
-                      {exp.technologies.map((tech, techIndex) => (
-                        <span
-                          key={techIndex}
-                          className="px-3 py-1 bg-gray-100 text-gray-800 text-sm rounded-full border border-gray-200 hover:bg-gray-200 transition-all duration-200"
-                        >
-                          {tech}
-                        </span>
-                      ))}
-                    </div>
-                  </motion.div>
-                </div>
-
-                {/* Spacer for the other half on desktop */}
-                <div className="hidden md:block w-5/12"></div>
-              </motion.div>
-            ))}
-          </div>
         </div>
 
-        {/* Call to Action */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mt-16"
-        >
-          <div className="bg-gradient-to-r from-primary-50 to-blue-50 p-8 rounded-lg max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Ready to Collaborate?
-            </h3>
-            <p className="text-gray-600 mb-6">
-              I'm always excited to work on challenging AI projects and build innovative solutions.
-            </p>
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"
-            >
-              Let's Work Together
-            </motion.a>
-          </div>
-        </motion.div>
+        <ol className="relative border-l border-gray-300 ml-3">
+          {experiences.map((exp, index) => {
+            const isOpen = openRoles.has(index);
+            const panelId = `exp-panel-${index}`;
+            const imgs = exp.images ?? (exp.image ? [exp.image] : []);
+            const current = imageIndices[index] || 0;
+
+            return (
+              <li key={exp.company} className="relative pl-8 sm:pl-10 pb-4 last:pb-0">
+                {/* Timeline marker: filled for the current role */}
+                <span
+                  aria-hidden="true"
+                  className={`absolute -left-[7px] top-6 h-3.5 w-3.5 rounded-full border-2 ${
+                    index === 0 ? 'bg-primary-600 border-primary-600' : 'bg-gray-50 border-gray-400'
+                  }`}
+                />
+
+                <div className={`rounded-lg border bg-white transition-colors ${isOpen ? 'border-gray-300' : 'border-transparent hover:border-gray-200'}`}>
+                  <button
+                    type="button"
+                    onClick={() => toggleRole(index)}
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    className="w-full flex items-center gap-4 p-4 sm:p-5 text-left rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
+                  >
+                    <div className="h-11 w-11 flex-shrink-0 rounded-md border border-gray-200 bg-white flex items-center justify-center p-1.5">
+                      {exp.logo && (
+                        <img
+                          loading="lazy"
+                          decoding="async"
+                          src={exp.logo}
+                          alt=""
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      )}
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4">
+                        <h3 className="font-semibold text-gray-900 text-base sm:text-lg">{exp.position}</h3>
+                        <span className="text-sm text-gray-500 whitespace-nowrap tabular-nums">{exp.period}</span>
+                      </div>
+                      <p className="text-sm text-gray-600 truncate">
+                        <span className="font-medium text-primary-700">{exp.company}</span>
+                        <span className="text-gray-400">, </span>
+                        {exp.location}
+                      </p>
+                    </div>
+                    <ChevronDownIcon
+                      className={`h-5 w-5 flex-shrink-0 text-gray-400 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}
+                    />
+                  </button>
+
+                  <AnimatePresence initial={false}>
+                    {isOpen && (
+                      <motion.div
+                        id={panelId}
+                        key="panel"
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: 'auto', opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.25, ease: 'easeOut' }}
+                        className="overflow-hidden"
+                      >
+                        <div className="px-4 sm:px-5 pb-5 sm:pl-[5.25rem] grid gap-5 md:grid-cols-[1fr_14rem]">
+                          <div>
+                            <ul className="space-y-2 mb-4">
+                              {exp.description.map((desc, descIndex) => (
+                                <li key={descIndex} className="text-gray-600 leading-relaxed flex items-start">
+                                  <span aria-hidden="true" className="mt-2.5 mr-3 h-1 w-1 flex-shrink-0 rounded-full bg-primary-600" />
+                                  <span>{desc}</span>
+                                </li>
+                              ))}
+                            </ul>
+                            <div className="flex flex-wrap gap-1.5">
+                              {exp.technologies.map((tech) => (
+                                <span key={tech} className="px-2.5 py-0.5 bg-gray-100 text-gray-700 text-xs rounded-full">
+                                  {tech}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+
+                          {imgs.length > 0 && (
+                            <div className="relative rounded-md overflow-hidden self-start group">
+                              <img
+                                loading="lazy"
+                                decoding="async"
+                                src={imgs[current]}
+                                alt={`${exp.company} team`}
+                                className="w-full h-40 md:h-36 object-cover"
+                              />
+                              {imgs.length > 1 && (
+                                <>
+                                  <button
+                                    type="button"
+                                    aria-label="Previous photo"
+                                    onClick={() => handlePrevImage(index, imgs.length)}
+                                    className="absolute left-1.5 top-1/2 -translate-y-1/2 p-1.5 bg-black/40 hover:bg-black/60 rounded-full text-white"
+                                  >
+                                    <ChevronLeftIcon className="h-4 w-4" />
+                                  </button>
+                                  <button
+                                    type="button"
+                                    aria-label="Next photo"
+                                    onClick={() => handleNextImage(index, imgs.length)}
+                                    className="absolute right-1.5 top-1/2 -translate-y-1/2 p-1.5 bg-black/40 hover:bg-black/60 rounded-full text-white"
+                                  >
+                                    <ChevronRightIcon className="h-4 w-4" />
+                                  </button>
+                                </>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
       </div>
     </section>
   );

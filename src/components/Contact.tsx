@@ -12,14 +12,14 @@ const Contact: React.FC = () => {
       label: "Email",
       value: "loay.nasserr@gmail.com",
       href: "mailto:loay.nasserr@gmail.com",
-      color: "from-blue-500 to-cyan-600"
+      color: "from-primary-600 to-primary-700"
     },
     {
       icon: <MapPinIcon className="h-6 w-6" />,
       label: "Location",
       value: "Germany / Egypt",
       href: null,
-      color: "from-purple-500 to-pink-600"
+      color: "from-primary-600 to-primary-700"
     }
   ];
 
@@ -48,27 +48,18 @@ const Contact: React.FC = () => {
     <section id="contact" className="py-20 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-12 max-w-3xl"
         >
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
             Get In Touch
           </h2>
-          <div className="w-24 h-1 bg-primary-600 mx-auto rounded-full"></div>
-          <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-600 max-w-2xl">
             I'm always open to discussing new opportunities, collaborations, or just having a chat about AI and technology.
           </p>
         </motion.div>
 
         {/* Contact Information */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="text-center"
         >
           <h3 className="text-2xl font-bold text-gray-900 mb-8">
@@ -79,10 +70,6 @@ const Contact: React.FC = () => {
             {contactInfo.map((info, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                viewport={{ once: true }}
                 className="flex flex-col items-center p-6 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
               >
                 <div className={`p-3 rounded-lg bg-gradient-to-r ${info.color} mb-4`}>
@@ -121,8 +108,6 @@ const Contact: React.FC = () => {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  whileHover={{ scale: 1.1 }}
-                  whileTap={{ scale: 0.95 }}
                   className="p-3 bg-gray-100 rounded-lg text-gray-600 hover:text-primary-600 transition-colors"
                 >
                   {social.icon}
@@ -135,10 +120,6 @@ const Contact: React.FC = () => {
 
       {/* Footer */}
       <motion.footer
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        transition={{ duration: 0.8 }}
-        viewport={{ once: true }}
         className="mt-20 pt-8 border-t border-gray-200"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

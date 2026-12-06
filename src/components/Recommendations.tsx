@@ -222,10 +222,6 @@ const Recommendations: React.FC = () => {
     <section id="recommendations" className="py-16 bg-white border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
           className="text-center mb-12"
         >
           <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -310,7 +306,7 @@ const Recommendations: React.FC = () => {
                                 className="w-20 h-20 rounded-full object-cover border-3 border-primary-200"
                               />
                             ) : (
-                              <div className="w-20 h-20 rounded-full bg-blue-500 flex items-center justify-center border-3 border-primary-200">
+                              <div className="w-20 h-20 rounded-full bg-primary-500 flex items-center justify-center border-3 border-primary-200">
                                 <span className="text-white font-bold text-xl">
                                   {rec.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
                                 </span>
@@ -347,7 +343,7 @@ const Recommendations: React.FC = () => {
                       </blockquote>
 
                       {/* Bottom Border Accent */}
-                      <div className="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-primary-400 to-blue-400 rounded-full"></div>
+                      <div className="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-primary-400 to-primary-400 rounded-full"></div>
                     </>
                   );
                 })()}
@@ -360,7 +356,7 @@ const Recommendations: React.FC = () => {
             <div className="mt-6 max-w-xs mx-auto">
               <div className="h-1 bg-gray-200 rounded-full overflow-hidden">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-primary-500 to-blue-500 rounded-full"
+                  className="h-full bg-gradient-to-r from-primary-500 to-primary-500 rounded-full"
                   initial={{ width: '0%' }}
                   animate={{ width: `${progress}%` }}
                   transition={{ duration: 0.1, ease: "linear" }}

@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, MotionConfig } from 'framer-motion';
+import { MotionConfig } from 'framer-motion';
 import Hero from './components/Hero';
 import Companies from './components/Companies';
 import About from './components/About';
@@ -21,11 +21,7 @@ function App() {
       <Hotjar />
       <Navigation />
       
-      <motion.main
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5 }}
-      >
+      <main>
         <Hero />
         <Companies />
         <Recommendations />
@@ -37,7 +33,7 @@ function App() {
         <Awards />
         <Skills />
         <Contact />
-      </motion.main>
+      </main>
     </div>
     </MotionConfig>
   );

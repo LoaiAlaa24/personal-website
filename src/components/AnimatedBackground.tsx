@@ -20,10 +20,10 @@ const codeSnippets = [
 ];
 
 const icons = [
-  { Icon: CpuChipIcon, color: 'text-blue-400', top: '30%', left: '42%', delay: '0s' },
-  { Icon: CircleStackIcon, color: 'text-purple-400', top: '60%', left: '30%', delay: '3s' },
-  { Icon: CommandLineIcon, color: 'text-green-400', top: '12%', left: '85%', delay: '6s' },
-  { Icon: ChatBubbleLeftRightIcon, color: 'text-pink-400', top: '78%', left: '88%', delay: '9s' },
+  { Icon: CpuChipIcon, color: 'text-primary-400', top: '30%', left: '42%', delay: '0s' },
+  { Icon: CircleStackIcon, color: 'text-primary-400', top: '60%', left: '30%', delay: '3s' },
+  { Icon: CommandLineIcon, color: 'text-primary-400', top: '12%', left: '85%', delay: '6s' },
+  { Icon: ChatBubbleLeftRightIcon, color: 'text-primary-400', top: '78%', left: '88%', delay: '9s' },
 ];
 
 const nodes = [
@@ -64,8 +64,8 @@ const AnimatedBackground: React.FC = () => {
         className="absolute inset-0 opacity-5"
         style={{
           backgroundImage: `
-            linear-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(59, 130, 246, 0.1) 1px, transparent 1px)
+            linear-gradient(rgba(74, 85, 214, 0.1) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(74, 85, 214, 0.1) 1px, transparent 1px)
           `,
           backgroundSize: '50px 50px',
         }}
@@ -75,9 +75,9 @@ const AnimatedBackground: React.FC = () => {
       <svg className="absolute inset-0 w-full h-full opacity-20" viewBox="0 0 100 100" preserveAspectRatio="none">
         <defs>
           {[
-            ['g1', '#3B82F6'],
-            ['g2', '#8B5CF6'],
-            ['g3', '#10B981'],
+            ['g1', '#4A55D6'],
+            ['g2', '#4A55D6'],
+            ['g3', '#4A55D6'],
           ].map(([id, color]) => (
             <linearGradient key={id} id={id} x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor={color} stopOpacity="0" />
@@ -117,7 +117,7 @@ const AnimatedBackground: React.FC = () => {
       {nodes.map((n, i) => (
         <div
           key={i}
-          className="hero-pulse absolute w-3 h-3 rounded-full bg-gradient-to-r from-blue-400 to-purple-500"
+          className="hero-pulse absolute w-3 h-3 rounded-full bg-gradient-to-r from-primary-400 to-primary-500"
           style={{ top: n.top, left: n.left, animationDelay: n.delay }}
         />
       ))}
@@ -126,7 +126,7 @@ const AnimatedBackground: React.FC = () => {
       {particles.map((p, i) => (
         <div
           key={i}
-          className="hero-particle absolute left-0 w-2 h-2 rounded-full bg-gradient-to-r from-green-400 to-cyan-400"
+          className="hero-particle absolute left-0 w-2 h-2 rounded-full bg-gradient-to-r from-primary-400 to-primary-400"
           style={{ top: p.top, animationDelay: p.delay, animationDuration: p.duration }}
         />
       ))}
