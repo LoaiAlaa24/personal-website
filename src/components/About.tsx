@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { AcademicCapIcon, GlobeAltIcon, TrophyIcon } from '@heroicons/react/24/outline';
-import { FitnessCenter } from '@mui/icons-material';
+import { AcademicCapIcon, GlobeAltIcon, TrophyIcon, FireIcon } from '@heroicons/react/24/outline';
 
 const About: React.FC = () => {
   const highlights = [
@@ -72,8 +71,8 @@ const About: React.FC = () => {
                   <p className="text-gray-600">loay.nasserr@gmail.com</p>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Phone</h4>
-                  <p className="text-gray-600">+49 15224007210<br/>+20 1012345167</p>
+                  <h4 className="font-semibold text-gray-900 mb-2">LinkedIn</h4>
+                  <a href="https://linkedin.com/in/loaynaser" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">linkedin.com/in/loaynaser</a>
                 </div>
               </div>
             </div>
@@ -128,7 +127,7 @@ const About: React.FC = () => {
             <div className="bg-gradient-to-r from-primary-50 to-blue-50 p-6 rounded-lg">
               <div className="flex items-center mb-4">
                 <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4 border border-gray-200">
-                  <img src="/universities/tum.png" alt="TUM Logo" className="w-8 h-8 object-contain" />
+                  <img loading="lazy" decoding="async" src="/universities/tum.png" alt="TUM Logo" className="w-8 h-8 object-contain" />
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-gray-900">
@@ -150,7 +149,7 @@ const About: React.FC = () => {
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-lg">
               <div className="flex items-center mb-4">
                 <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4 border border-gray-200">
-                  <img src="/universities/guc.png" alt="GUC Logo" className="w-8 h-8 object-contain" />
+                  <img loading="lazy" decoding="async" src="/universities/guc.png" alt="GUC Logo" className="w-8 h-8 object-contain" />
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-gray-900">
@@ -180,7 +179,7 @@ const About: React.FC = () => {
         >
           <div className="bg-gradient-to-r from-orange-50 to-red-50 p-8 rounded-lg max-w-2xl mx-auto">
             <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center justify-center gap-2">
-              <FitnessCenter className="text-orange-600" />
+              <FireIcon className="h-6 w-6 text-orange-600" />
               Fun Facts
             </h3>
             <p className="text-gray-600">

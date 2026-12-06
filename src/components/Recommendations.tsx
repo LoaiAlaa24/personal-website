@@ -303,6 +303,8 @@ const Recommendations: React.FC = () => {
                           <div className="flex-shrink-0">
                             {rec.image ? (
                               <img
+                                loading="lazy"
+                                decoding="async"
                                 src={rec.image}
                                 alt={`${rec.name} profile`}
                                 className="w-20 h-20 rounded-full object-cover border-3 border-primary-200"

@@ -34,7 +34,7 @@ const Experience: React.FC = () => {
       ],
       technologies: ["Claude", "Clay", "MCP", "AI Agents", "n8n", "Kafka", "HubSpot", "Grain", "Instantly", "HeyReach", "RAG"],
       color: "from-emerald-500 to-cyan-600",
-      image: "/personal_images/legartis/legartis.jpg",
+      image: "/personal_images/legartis/legartis.webp",
       images: null,
       logo: "/companies/legartis_logo.jpeg"
     },
@@ -51,7 +51,7 @@ const Experience: React.FC = () => {
       ],
       technologies: ["LangGraph", "FastAPI", "Azure", "Microsoft Power Automate", "LangSmith", "RAGAS", "Mentoring", "Teaching"],
       color: "from-blue-500 to-purple-600",
-      image: "/personal_images/efg/efg-team.jpg",
+      image: "/personal_images/efg/efg-team.webp",
       images: null,
       logo: "/companies/EFG_Holding_5e28ead0a8.png"
     },
@@ -61,17 +61,16 @@ const Experience: React.FC = () => {
       location: "Wolfsburg, Germany (On-site)",
       period: "Dec 2023 – Sep 2024",
       description: [
-        "Master Thesis: \"Simulation2Realism: Narrowing The Gap Between Simulation And Realism In Autonomous Driving\"",
-        "Conducted master thesis (graded 1.0) research focused on generating complex corner case datasets for autonomous driving algorithms using Diffusion Models",
-        "Implemented complex corner case scenes in the Unity game engine and transformed them into realistic scenes using generative AI",
-        "Generated high-quality synthetic data leveraging state-of-the-art diffusion models to enhance autonomous driving testing datasets"
+        "Master thesis (graded 1.0): \"Simulation2Realism: Narrowing The Gap Between Simulation And Realism In Autonomous Driving\"",
+        "Built complex corner case scenes in Unity and transformed them into realistic scenes using diffusion models, generating high-quality synthetic data for autonomous driving testing",
+        "Presented the results to the Volkswagen Executive Board at the annual Future Mobility Days"
       ],
       technologies: ["Diffusion Models", "Generative AI", "Unity", "PyTorch", "Computer Vision", "Python", "Autonomous Driving"],
       color: "from-green-500 to-teal-600",
       image: null,
       images: [
-        "/personal_images/volkswagen/volkswagen group.gif",
-        "/personal_images/volkswagen/volkswagen group.jpeg"
+        "/personal_images/volkswagen/volkswagen group.webp",
+        "/personal_images/volkswagen/volkswagen group.webp"
       ],
       logo: "/companies/volkswagen_group.svg"
     },
@@ -81,15 +80,13 @@ const Experience: React.FC = () => {
       location: "Dubai, UAE (Remote)",
       period: "Sep 2022 – Dec 2023",
       description: [
-        "Responsible for research and development of Machine Learning models using Python; built a booking recommendation system using clustering methods",
-        "The recommendation engine enabled the business side to build more efficient subscription packages and increased the workspace change percentage for users",
-        "Developed a CNN model combined with OpenCV that classifies images of co-working spaces as good or bad using the company's criteria",
-        "Handled data ETL pipelines using SQL and visualized them in Google Data Studio to help the business side make critical decisions",
-        "Built data-driven solutions using state-of-the-art software engineering paradigms"
+        "Built a booking recommendation engine using clustering, helping the business design more efficient subscription packages and increasing workspace switching among users",
+        "Developed a CNN + OpenCV model that classifies co-working space images as good or bad against the company's quality criteria",
+        "Owned SQL ETL pipelines and Google Data Studio dashboards that informed critical business decisions"
       ],
       technologies: ["Python", "Clustering", "Recommendation Systems", "CNN", "OpenCV", "SQL", "Pandas", "Google Data Studio"],
       color: "from-orange-500 to-red-600",
-      image: "/personal_images/hotdesk/hotdesk.jpg",
+      image: "/personal_images/hotdesk/hotdesk.webp",
       images: null,
       logo: "/companies/hotdesk.png"
     },
@@ -99,15 +96,13 @@ const Experience: React.FC = () => {
       location: "Munich, Germany (Hybrid)",
       period: "Oct 2022 – Nov 2023",
       description: [
-        "Responsible for developing AI-driven solutions using PyTorch",
-        "Implemented German email classification using NLP, classifying emails into 10 topics by fine-tuning German BERT",
-        "Implemented a data anonymization model that takes PDF documents as input, uses OCR to extract text, and anonymizes it using NLP entity recognition",
-        "Fine-tuned BERT, spaCy and Flair on an SWM NER dataset to build the data anonymization pipeline",
-        "Utilized Regex to match complex data patterns"
+        "Fine-tuned German BERT to classify incoming emails into 10 topics",
+        "Built a PDF anonymization pipeline combining OCR with NER models (BERT, spaCy, Flair) fine-tuned on an internal SWM dataset",
+        "Developed AI-driven solutions in PyTorch for enterprise process automation"
       ],
       technologies: ["PyTorch", "BERT", "NLP", "NER", "OCR", "spaCy", "Flair", "LLMs", "Regex"],
       color: "from-indigo-500 to-purple-600",
-      image: "/personal_images/swm/swm.gif",
+      image: "/personal_images/swm/swm.webp",
       images: null,
       logo: "/companies/swm.png"
     },
@@ -117,17 +112,13 @@ const Experience: React.FC = () => {
       location: "Munich, Germany (Hybrid)",
       period: "Jul 2021 – Sep 2022",
       description: [
-        "Developed the NLP engine and built the dense passage retrieval search engine",
-        "Built dense passage retrieval using Generative Pseudo Labeling (GPL), utilizing embeddings to search by semantic meaning instead of syntax overlap",
-        "Built the KNOWRON and Voith apps that enable workers to search and retrieve documents for a specified machine",
-        "Built the Control Suite web application, designed as the portal for the business side (companies, manufacturers, etc.)",
-        "Met the KPIs set by stakeholders to help raise funding",
-        "Used the MERN stack as the main development paradigm for the apps and the Control Suite",
-        "Published the KNOWRON and Voith apps on the App Store and Google Play"
+        "Built the dense passage retrieval search engine using Generative Pseudo Labeling (GPL), searching by semantic meaning instead of keyword overlap",
+        "Built the KNOWRON and Voith apps (published on the App Store and Google Play) and the Control Suite web portal using the MERN stack",
+        "Delivered on stakeholder KPIs that supported the company's fundraising"
       ],
       technologies: ["Dense Retrieval", "GPL", "Semantic Search", "NLP", "MERN Stack", "React Native", "Web Engineering"],
       color: "from-cyan-500 to-blue-600",
-      image: "/personal_images/knowron/IMG_6487.jpg",
+      image: "/personal_images/knowron/IMG_6487.webp",
       images: null,
       logo: "/companies/Knowron.png"
     },
@@ -157,7 +148,7 @@ const Experience: React.FC = () => {
       ],
       technologies: ["Python", "Java", "OOP", "Teaching", "Programming Fundamentals"],
       color: "from-teal-500 to-green-600",
-      image: "/personal_images/guc/package.jpeg",
+      image: "/personal_images/guc/package.webp",
       images: null,
       logo: "/companies/guc.png"
     }
@@ -211,9 +202,6 @@ const Experience: React.FC = () => {
                   >
                     {/* Header */}
                     <div className="mb-4">
-                      {/* <div className={`inline-block p-3 rounded-lg bg-gradient-to-r ${exp.color} mb-4`}>
-                        <BriefcaseIcon className="h-6 w-6 text-white" />
-                      </div> */}
                       
                       <h3 className="text-xl font-bold text-gray-900 mb-2">
                         {exp.position}
@@ -222,7 +210,7 @@ const Experience: React.FC = () => {
                       <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600 mb-4">
                         <div className="flex items-center">
                           {exp.logo && (
-                            <img 
+                            <img loading="lazy" decoding="async" 
                               src={exp.logo} 
                               alt={`${exp.company} logo`}
                               className="w-5 h-5 object-contain mr-2"
@@ -256,6 +244,8 @@ const Experience: React.FC = () => {
                             <>
                               <AnimatePresence mode="wait">
                                 <motion.img
+                                  loading="lazy"
+                                  decoding="async"
                                   key={`${index}-${imageIndices[index] || 0}`}
                                   src={exp.images![imageIndices[index] || 0]}
                                   alt={`${exp.company} experience - Image ${(imageIndices[index] || 0) + 1}`}
@@ -298,7 +288,7 @@ const Experience: React.FC = () => {
                             </>
                           ) : (
                             // Single image
-                            <img 
+                            <img loading="lazy" decoding="async" 
                               src={exp.image || (exp.images && exp.images[0]) || ''} 
                               alt={`${exp.company} experience`}
                               className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"

@@ -64,6 +64,8 @@ const References: React.FC = () => {
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center space-x-3">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={ref.logo}
                     alt={`${ref.company} logo`}
                     className="w-8 h-8 object-contain"

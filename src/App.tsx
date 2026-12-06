@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, MotionConfig } from 'framer-motion';
 import Hero from './components/Hero';
 import Companies from './components/Companies';
 import About from './components/About';
@@ -16,6 +16,7 @@ import Hotjar from './components/Hotjar';
 
 function App() {
   return (
+    <MotionConfig reducedMotion="user">
     <div className="min-h-screen bg-gray-50 overflow-x-hidden w-full">
       <Hotjar />
       <Navigation />
@@ -38,6 +39,7 @@ function App() {
         <Contact />
       </motion.main>
     </div>
+    </MotionConfig>
   );
 }
 

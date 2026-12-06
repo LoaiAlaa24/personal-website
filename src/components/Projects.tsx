@@ -126,7 +126,7 @@ const Projects: React.FC = () => {
       technologies: ["LangGraph", "RAG", "FastAPI", "Azure", "Power Automate", "LangSmith", "RAGAS", "Pandas", "SQL"],
       icon: <ChatBubbleBottomCenterTextIcon className="h-8 w-8" />,
       color: "from-blue-600 to-indigo-700",
-      image: "/projects/efg holding.png",
+      image: "/projects/efg holding.webp",
       github: null,
       demo: null,
       company: "EFG Holding",
@@ -144,7 +144,7 @@ const Projects: React.FC = () => {
       technologies: ["Unity", "Stable Diffusion XL", "PyTorch", "Computer Vision", "Autonomous Driving"],
       icon: <CpuChipIcon className="h-8 w-8" />,
       color: "from-green-500 to-teal-600",
-      image: "/projects/volkswagen 1.png",
+      image: "/projects/volkswagen 1.webp",
       github: null,
       demo: null,
       company: "Volkswagen Group",
@@ -162,7 +162,7 @@ const Projects: React.FC = () => {
       technologies: ["FLAN T5", "Zero-Shot Learning", "Few-Shot Learning", "Prompt Engineering", "PEFT", "PrivacyGLUE"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
       color: "from-emerald-500 to-teal-600",
-      image: "/projects/tum practical course.png",
+      image: "/projects/tum practical course.webp",
       github: null,
       demo: null,
       company: "TUM",
@@ -180,7 +180,7 @@ const Projects: React.FC = () => {
       technologies: ["Python", "Flask", "AWS", "Machine Learning", "Recommendation Systems"],
       icon: <SparklesIcon className="h-8 w-8" />,
       color: "from-orange-500 to-red-600",
-      image: "/projects/hotdesk recommendation engine.png",
+      image: "/projects/hotdesk recommendation engine.webp",
       github: null,
       demo: null,
       company: "Hotdesk",
@@ -198,7 +198,7 @@ const Projects: React.FC = () => {
       technologies: ["Python", "OpenCV", "CNN", "Google Data Studio", "Computer Vision"],
       icon: <CpuChipIcon className="h-8 w-8" />,
       color: "from-blue-500 to-cyan-600",
-      image: "/projects/hotdesk quality assurance.png",
+      image: "/projects/hotdesk quality assurance.webp",
       github: null,
       demo: null,
       company: "Hotdesk",
@@ -234,7 +234,7 @@ const Projects: React.FC = () => {
       technologies: ["Python", "PyTorch", "German BERT", "LDA", "NLP"],
       icon: <ChatBubbleBottomCenterTextIcon className="h-8 w-8" />,
       color: "from-indigo-500 to-purple-600",
-      image: "/projects/swm email classifier.png",
+      image: "/projects/swm email classifier.webp",
       github: null,
       demo: null,
       company: "Stadtwerke München",
@@ -252,7 +252,7 @@ const Projects: React.FC = () => {
       technologies: ["Dense Passage Retrieval", "Embeddings", "Cosine Similarity", "Flutter", "GPL", "BEIR Format"],
       icon: <DocumentMagnifyingGlassIcon className="h-8 w-8" />,
       color: "from-teal-500 to-green-600",
-      image: "/projects/knowron Dense Passage.png",
+      image: "/projects/knowron Dense Passage.webp",
       github: null,
       demo: null,
       company: "KNOWRON",
@@ -270,7 +270,7 @@ const Projects: React.FC = () => {
       technologies: ["React Native", "Cross-platform", "Offline Storage", "QR Scanning", "Mobile Development"],
       icon: <DevicePhoneMobileIcon className="h-8 w-8" />,
       color: "from-cyan-500 to-blue-600",
-      image: "/projects/knowron apps.png",
+      image: "/projects/knowron apps.webp",
       github: null,
       demo: null,
       company: "KNOWRON",
@@ -306,7 +306,7 @@ const Projects: React.FC = () => {
       technologies: ["C#", "Python", "Keras", "Unity3D", "CNN", "Supervised Learning"],
       icon: <CpuChipIcon className="h-8 w-8" />,
       color: "from-yellow-500 to-orange-600",
-      image: "/projects/drive like an egyptian.png",
+      image: "/projects/drive like an egyptian.webp",
       github: null,
       demo: "https://www.youtube.com/watch?v=_mnGsw9FBTk",
       company: "GUC",
@@ -373,20 +373,12 @@ const Projects: React.FC = () => {
               {/* Project Image */}
               {project.image && (
                 <div className="relative h-64 bg-gray-50 flex items-center justify-center overflow-hidden">
-                  <img 
+                  <img loading="lazy" decoding="async" 
                     src={project.image} 
                     alt={`${project.title} screenshot`}
                     className="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
                   
-                  {/* Icon overlay */}
-                  {/* <div className="absolute top-4 left-4">
-                    <div className={`p-3 rounded-xl bg-white/90 backdrop-blur-sm shadow-lg`}>
-                      <div className={`text-transparent bg-gradient-to-r ${project.color} bg-clip-text`}>
-                        {project.icon}
-                      </div>
-                    </div>
-                  </div> */}
                 </div>
               )}
               
@@ -399,7 +391,7 @@ const Projects: React.FC = () => {
                     </h3>
                     {project.company && project.logo && (
                       <div className="flex items-center">
-                        <img 
+                        <img loading="lazy" decoding="async" 
                           src={project.logo} 
                           alt={`${project.company} logo`}
                           className="w-4 h-4 object-contain mr-2"

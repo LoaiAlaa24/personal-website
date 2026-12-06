@@ -15,15 +15,15 @@ const Leadership: React.FC = () => {
   const [isCharityAutoPlay, setIsCharityAutoPlay] = useState(true);
 
   const cop29Images = [
-    "/personal_images/cop29/cop29.jpeg",
-    "/personal_images/cop29/IMG_6671.jpg", 
-    "/personal_images/cop29/PHOTO-2025-03-24-14-11-47.jpg",
-    "/personal_images/cop29/cop29-2.gif"
+    "/personal_images/cop29/cop29.webp",
+    "/personal_images/cop29/IMG_6671.webp", 
+    "/personal_images/cop29/PHOTO-2025-03-24-14-11-47.webp",
+    "/personal_images/cop29/cop29-2.webp"
   ];
 
   const charityImages = [
-    "/charity/IMG_2034.JPG",
-    "/charity/ea1c798a-67c2-4204-87fe-ea1dd9e2a8de.JPG"
+    "/charity/IMG_2034.webp",
+    "/charity/ea1c798a-67c2-4204-87fe-ea1dd9e2a8de.webp"
   ];
 
   // Auto-play functionality for COP29 images
@@ -121,6 +121,8 @@ const Leadership: React.FC = () => {
             >
               <AnimatePresence mode="wait">
                 <motion.img
+                  loading="lazy"
+                  decoding="async"
                   key={currentImageIndex}
                   src={cop29Images[currentImageIndex]}
                   alt={`COP29 Azerbaijan - Image ${currentImageIndex + 1}`}
@@ -171,7 +173,7 @@ const Leadership: React.FC = () => {
                       rel="noopener noreferrer"
                       className="p-3 bg-black/40 hover:bg-black/60 backdrop-blur-md rounded-xl border border-white/30 transition-all duration-300 hover:scale-105 group"
                     >
-                      <img 
+                      <img loading="lazy" decoding="async" 
                         src="/companies/petrotreatment.png" 
                         alt="Petrotreatment Logo"
                         className="h-8 w-8 object-contain brightness-0 invert group-hover:brightness-75 transition-all duration-300"
@@ -354,6 +356,8 @@ const Leadership: React.FC = () => {
             >
               <AnimatePresence mode="wait">
                 <motion.img
+                  loading="lazy"
+                  decoding="async"
                   key={currentCharityImageIndex}
                   src={charityImages[currentCharityImageIndex]}
                   alt={`Earth Charity - Image ${currentCharityImageIndex + 1}`}
@@ -400,6 +404,8 @@ const Leadership: React.FC = () => {
                   <div className="flex items-center space-x-4 text-white">
                     <div className="p-3 bg-black/40 backdrop-blur-md rounded-xl border border-white/30">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src="/charity/logo.png"
                         alt="Earth Charity Logo"
                         className="h-8 w-8 object-contain rounded"

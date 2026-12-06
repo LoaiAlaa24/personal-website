@@ -2,7 +2,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import {
   EnvelopeIcon,
-  PhoneIcon,
   MapPinIcon
 } from '@heroicons/react/24/outline';
 
@@ -14,13 +13,6 @@ const Contact: React.FC = () => {
       value: "loay.nasserr@gmail.com",
       href: "mailto:loay.nasserr@gmail.com",
       color: "from-blue-500 to-cyan-600"
-    },
-    {
-      icon: <PhoneIcon className="h-6 w-6" />,
-      label: "Phone",
-      value: "+49 15224007210 / +20 1012345167",
-      href: "tel:+4915224007210",
-      color: "from-green-500 to-teal-600"
     },
     {
       icon: <MapPinIcon className="h-6 w-6" />,

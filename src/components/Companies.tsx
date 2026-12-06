@@ -103,6 +103,8 @@ const Companies: React.FC = () => {
                 >
                   <div className="w-40 h-24 bg-white rounded-2xl hover:shadow-2xl flex items-center justify-center transition-all duration-300 p-2">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={company.logo}
                       alt={`${company.name} logo`}
                       className="max-w-full max-h-full object-contain grayscale hover:grayscale-0 opacity-80 hover:opacity-100 transition-all duration-500"

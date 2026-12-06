@@ -70,7 +70,7 @@ const Hero: React.FC = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
               >
-                 AI engineer turning research into products and pipelines into revenue.
+                Turning research into products and pipelines into revenue.
               </motion.p>
             </motion.div>
 
@@ -146,11 +146,7 @@ const Hero: React.FC = () => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.3 }}
           >
-            <motion.div
-              className="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-primary-400 via-blue-400 to-purple-400 blur-3xl"
-              animate={{ opacity: [0.25, 0.4, 0.25], scale: [1, 1.08, 1] }}
-              transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            />
+            <div className="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-primary-400 via-blue-400 to-purple-400 blur-3xl opacity-30" />
             <motion.img
               src="/personal_images/founder.webp"
               alt="Loay Nasser"

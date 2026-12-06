@@ -34,8 +34,8 @@ const Awards: React.FC = () => {
             className="bg-yellow-50 p-8 rounded-lg text-center shadow-lg hover:shadow-xl transition-all duration-300"
           >
             <div className="relative rounded-lg overflow-hidden mb-6 shadow-md">
-              <img 
-                src="/personal_images/facebook hackathon/IMG_1866.jpg" 
+              <img loading="lazy" decoding="async" 
+                src="/personal_images/facebook hackathon/IMG_1866.webp" 
                 alt="Facebook Hackathon Award"
                 className="w-full h-48 object-contain hover:scale-105 transition-transform duration-500"
               />
@@ -66,30 +66,6 @@ const Awards: React.FC = () => {
           </motion.div>
         </motion.div>
 
-        {/* Additional Achievement */}
-        {/* <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: true }}
-          className="mt-12 text-center"
-        >
-          <div className="bg-gradient-to-r from-primary-50 to-blue-50 p-8 rounded-lg max-w-3xl mx-auto">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Academic Excellence
-            </h3>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div>
-                <h4 className="text-lg font-semibold text-gray-900 mb-2">Master's Thesis</h4>
-                <p className="text-primary-600 font-medium">Grade: 1.0 (Highest Distinction)</p>
-              </div>
-              <div>
-                <h4 className="text-lg font-semibold text-gray-900 mb-2">Bachelor's Thesis</h4>
-                <p className="text-blue-600 font-medium">Grade: 1.0 (Highest Distinction)</p>
-              </div>
-            </div>
-          </div>
-        </motion.div> */}
       </div>
     </section>
   );

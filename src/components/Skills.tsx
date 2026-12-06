@@ -6,14 +6,13 @@ import {
   CloudIcon, 
   CommandLineIcon,
   CircleStackIcon,
-  DevicePhoneMobileIcon
+  DevicePhoneMobileIcon,
+  ChatBubbleLeftRightIcon,
+  EyeIcon,
+  SparklesIcon,
+  HandThumbUpIcon,
+  BoltIcon
 } from '@heroicons/react/24/outline';
-import { 
-  Psychology, 
-  Visibility, 
-  AutoAwesome, 
-  ThumbUp
-} from '@mui/icons-material';
 
 const Skills: React.FC = () => {
   const skillCategories = [
@@ -156,11 +155,11 @@ const Skills: React.FC = () => {
           </h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
             {[
-              { name: "Natural Language Processing", icon: <Psychology className="text-4xl text-blue-600" />, color: "bg-blue-100" },
-              { name: "Computer Vision", icon: <Visibility className="text-4xl text-green-600" />, color: "bg-green-100" },
-              { name: "Generative AI", icon: <AutoAwesome className="text-4xl text-purple-600" />, color: "bg-purple-100" },
-              { name: "Recommendation Systems", icon: <ThumbUp className="text-4xl text-orange-600" />, color: "bg-orange-100" },
-              { name: "Agentic GTM Automation", icon: <AutoAwesome className="text-4xl text-emerald-600" />, color: "bg-emerald-100" }
+              { name: "Natural Language Processing", icon: <ChatBubbleLeftRightIcon className="h-9 w-9 mx-auto text-blue-600" />, color: "bg-blue-100" },
+              { name: "Computer Vision", icon: <EyeIcon className="h-9 w-9 mx-auto text-green-600" />, color: "bg-green-100" },
+              { name: "Generative AI", icon: <SparklesIcon className="h-9 w-9 mx-auto text-purple-600" />, color: "bg-purple-100" },
+              { name: "Recommendation Systems", icon: <HandThumbUpIcon className="h-9 w-9 mx-auto text-orange-600" />, color: "bg-orange-100" },
+              { name: "Agentic GTM Automation", icon: <BoltIcon className="h-9 w-9 mx-auto text-emerald-600" />, color: "bg-emerald-100" }
             ].map((specialization, index) => (
               <motion.div
                 key={index}
@@ -180,44 +179,6 @@ const Skills: React.FC = () => {
           </div>
         </motion.div>
 
-        {/* Certifications & Learning */}
-        {/* <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="mt-20"
-        >
-          <div className="bg-gradient-to-r from-primary-50 to-blue-50 p-8 rounded-lg">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
-              Continuous Learning
-            </h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <EmojiEvents className="text-2xl text-white" />
-                </div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  DeepLearning.AI Specialization
-                </h4>
-                <p className="text-gray-600 text-sm">
-                  Completed Andrew Ng's comprehensive ML course series
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <MenuBook className="text-2xl text-white" />
-                </div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  Research & Development
-                </h4>
-                <p className="text-gray-600 text-sm">
-                  Active research in multimodal AI and autonomous systems
-                </p>
-              </div>
-            </div>
-          </div>
-        </motion.div> */}
       </div>
     </section>
   );
