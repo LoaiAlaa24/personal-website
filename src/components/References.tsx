@@ -9,6 +9,13 @@ import {
 const References: React.FC = () => {
   const references = [
     {
+      company: "Legartis",
+      date: "November 30, 2026",
+      quote: "Mr. Nasser always performed the tasks assigned to him to our full satisfaction. He also reliably handled requests from several departments in parallel. With his work, he made a valuable contribution to the quality of our CRM data and to the automation of our sales and reporting processes. We regret his departure.",
+      logo: "/companies/legartis_logo.jpeg",
+      certificateFile: "/certificates/Legartis - Reference Letter.pdf"
+    },
+    {
       company: "Volkswagen Group",
       date: "September 20, 2024",
       quote: "His performance far exceeded our expectations and requirements. He successfully presented his thesis at the Volkswagen Executive Board's Future Mobility Days. His conduct was consistently exemplary.",
@@ -45,7 +52,7 @@ const References: React.FC = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
           {references.map((ref, index) => (
             <motion.div
               key={index}

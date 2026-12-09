@@ -34,7 +34,7 @@ const Experience: React.FC = () => {
       company: "Legartis GmbH",
       position: "GTM Engineer / AI Engineer",
       location: "Leipzig, Germany",
-      period: "Oct 2025 – Present",
+      period: "Oct 2025 – Nov 2026",
       description: [
         "Built an enrichment and ICP-qualification agent (Claude + Clay MCP + agentic web research) that resolves, verifies, and de-duplicates company and contact records, scores them against the ICP, and auto-routes high-fit accounts to the matching rep, cutting time-to-first-touch from 3 days to instant outreach.",
         "Designed an agentic meeting-intelligence pipeline that syncs Grain call recordings (MCP) and HubSpot email threads into a unified customer wiki, extracts SUGAARR metrics, and writes them back to CRM — replacing 8 hrs/week of manual call review and feeding verbatim customer pain points to Product, Sales, and Customer Success.",
