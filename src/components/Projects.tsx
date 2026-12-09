@@ -473,7 +473,7 @@ const Projects: React.FC = () => {
               Check out my GitHub profile for more projects, contributions, and code samples.
             </p>
             <motion.a
-              href="https://github.com/LoaiAlaa24"
+              href="https://github.com/loaynasserr"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center px-6 py-3 bg-gray-900 text-white font-medium rounded-lg transition-colors shadow-lg hover:shadow-xl"

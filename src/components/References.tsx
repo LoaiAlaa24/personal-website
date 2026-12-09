@@ -56,22 +56,24 @@ const References: React.FC = () => {
           {references.map((ref, index) => (
             <motion.div
               key={index}
-              className="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-all duration-300"
+              className="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-all duration-300 flex flex-col h-full"
             >
               {/* Company Header */}
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center space-x-3">
+                  <span className="h-10 w-10 flex-shrink-0 rounded-md bg-white border border-gray-200 flex items-center justify-center p-1.5">
                   <img
                     loading="lazy"
                     decoding="async"
                     src={ref.logo}
                     alt={`${ref.company} logo`}
-                    className="w-8 h-8 object-contain"
+                    className="max-h-full max-w-full object-contain"
                     onError={(e) => {
                       const target = e.target as HTMLImageElement;
                       target.style.display = 'none';
                     }}
                   />
+                  </span>
                   <div>
                     <h4 className="font-semibold text-gray-900 text-sm">
                       {ref.company}
@@ -85,12 +87,12 @@ const References: React.FC = () => {
               </div>
 
               {/* Quote */}
-              <blockquote className="text-gray-600 text-sm italic leading-relaxed mb-6">
+              <blockquote className="text-gray-600 text-sm italic leading-relaxed mb-6 flex-1">
                 "{ref.quote}"
               </blockquote>
 
-              {/* Actions */}
-              <div className="flex space-x-2">
+              {/* Actions (pinned to the bottom so they line up across cards) */}
+              <div className="flex space-x-2 mt-auto">
                 <motion.a
                   href={ref.certificateFile}
                   target="_blank"

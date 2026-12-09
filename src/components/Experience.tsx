@@ -32,17 +32,18 @@ const Experience: React.FC = () => {
   const experiences = [
     {
       company: "Legartis GmbH",
-      position: "GTM Engineer / AI Engineer",
+      position: "AI Automation Engineer",
       location: "Leipzig, Germany",
       period: "Oct 2025 – Nov 2026",
       description: [
-        "Built an enrichment and ICP-qualification agent (Claude + Clay MCP + agentic web research) that resolves, verifies, and de-duplicates company and contact records, scores them against the ICP, and auto-routes high-fit accounts to the matching rep, cutting time-to-first-touch from 3 days to instant outreach.",
-        "Designed an agentic meeting-intelligence pipeline that syncs Grain call recordings (MCP) and HubSpot email threads into a unified customer wiki, extracts SUGAARR metrics, and writes them back to CRM — replacing 8 hrs/week of manual call review and feeding verbatim customer pain points to Product, Sales, and Customer Success.",
-        "Built and shipped Charlie, a production RAG sales agent over a curated knowledge base, instrumented to log prospect questions as intent signals for reps deflecting 45% of inbound product questions.",
-        "Engineered a multichannel outbound engine integrating Clay, Instantly, and HeyReach with per-account AI personalization and reply sync back to HubSpot, plus a self-serve prospecting agent so reps build ICP-matched lists without engineering.",
-        "Owned the event-driven integration layer between product and HubSpot (n8n + Kafka): user/company creation, trial activity, in-product surveys, and lifecycle progression (Lead → MQL → Self-Service → SQL), with version control and review conventions."
+        "Reported directly to the Chief Revenue Officer, owning HubSpot CRM administration, data quality, and the automation of data and reporting processes across Sales, Marketing, Finance, and Customer Success",
+        "Built an AI enrichment and ICP-qualification agent (Claude + Clay MCP) that verifies and de-duplicates company and contact records, scores them against the ICP, and routes high-fit accounts to reps, cutting time-to-first-touch from 3 days to same-day",
+        "Shipped Charlie, a production RAG sales agent that deflects 45% of inbound product questions, and migrated its n8n backend from on-premise to n8n Cloud",
+        "Designed a meeting-intelligence pipeline that syncs Grain calls and HubSpot emails into a unified customer wiki and writes key metrics back to the CRM, replacing 8 hrs/week of manual call review",
+        "Strengthened revenue data: per-stage deal qualification requirements, mandatory invoicing properties for the HubSpot–Younium billing sync, segment-based default deal values, and backfilled associations for 36 closed-won deals",
+        "Built Metabase reports comparing customer usage with purchased quotas, giving Customer Success a reliable basis for account management"
       ],
-      technologies: ["Claude", "Clay", "MCP", "AI Agents", "n8n", "Kafka", "HubSpot", "Grain", "Instantly", "HeyReach", "RAG"],
+      technologies: ["Claude", "Clay", "MCP", "AI Agents", "RAG", "n8n", "HubSpot", "Metabase", "Younium", "Grain"],
       image: "/personal_images/legartis/legartis.webp",
       images: null,
       logo: "/companies/legartis_logo.jpeg"

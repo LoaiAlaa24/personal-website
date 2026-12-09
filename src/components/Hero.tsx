@@ -1,6 +1,7 @@
 import React from 'react';
-import { ArrowDownIcon, CalendarDaysIcon, DocumentArrowDownIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
+import { ArrowDownIcon, BriefcaseIcon, CalendarDaysIcon, DocumentArrowDownIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
 import AnimatedBackground from './AnimatedBackground';
+import EuTopUniversityIcon from './EuTopUniversityIcon';
 import { scrollToSection } from '../utils/scrollToSection';
 
 const Hero: React.FC = () => {
@@ -53,7 +54,7 @@ const Hero: React.FC = () => {
             </div>
 
             <div
-              className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start items-center mb-12"
+              className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center lg:justify-start items-center mb-8"
             >
               <button
                 onClick={handleDownloadResume}
@@ -81,11 +82,25 @@ const Hero: React.FC = () => {
               </button>
             </div>
 
+            {/* Credentials */}
+            <ul className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 mb-8 text-sm sm:text-base text-gray-700">
+              <li className="flex items-center gap-2">
+                <EuTopUniversityIcon className="h-9 w-9 flex-shrink-0 drop-shadow-sm" />
+                <span><span className="font-semibold text-gray-900">TUM</span> Top University in the EU</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="h-9 w-9 rounded-full bg-white border border-gray-200 flex items-center justify-center">
+                  <BriefcaseIcon className="h-4 w-4 text-primary-700" aria-hidden="true" />
+                </span>
+                <span><span className="font-semibold text-gray-900">7+ Years</span> of Experience</span>
+              </li>
+            </ul>
+
             <div
               className="flex justify-center lg:justify-start space-x-6 mb-12 lg:mb-0"
             >
               <a
-                href="https://github.com/LoaiAlaa24"
+                href="https://github.com/loaynasserr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-600 hover:text-primary-600 transition-colors"
